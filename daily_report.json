@@ -1,838 +1,1048 @@
 {
   "schema_version": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "summary": {
-    "total_assets": 736223.47,
-    "cash": 33983.47,
-    "market_value": 702240.0,
-    "daily_pnl": -4301.08,
-    "cumulative_pnl": -263776.53,
-    "daily_return_pct": -0.5808153153058869,
-    "cumulative_return_pct": -26.377653,
-    "positions_count": 28,
-    "position_pct": 95.3840822270988
+    "total_assets": 724474.82,
+    "cash": 20429.82,
+    "market_value": 704045.0,
+    "daily_pnl": -11748.65,
+    "cumulative_pnl": -275525.18,
+    "daily_return_pct": -1.5957994384503933,
+    "cumulative_return_pct": -27.552518,
+    "positions_count": 26,
+    "position_pct": 97.18005106098788
   },
   "trades": {
     "buys": [
       {
-        "trade_id": "0aa0f7a2-9388-5cf4-a1e4-b0e717a8a6a5",
-        "order_id": "c29a2668-b749-50dc-9807-e8c638b3a02a",
-        "code": "600315",
-        "name": "上海家化",
+        "trade_id": "1513b55f-6ded-508d-a6f3-fb0e52a44a5a",
+        "order_id": "6c6c7551-9312-5ceb-ae28-811f80a75eba",
+        "code": "601126",
+        "name": "四方股份",
         "side": "BUY",
-        "quantity": 1000,
-        "reference_close": 19.6,
-        "execution_price": 19.61,
-        "gross_amount": 19610.0,
-        "commission": 5.88,
+        "quantity": 800,
+        "reference_close": 29.91,
+        "execution_price": 29.92,
+        "gross_amount": 23936.0,
+        "commission": 7.18,
         "stamp_tax": 0.0,
-        "transfer_fee": 0.2,
-        "slippage_cost": 10.0,
+        "transfer_fee": 0.24,
+        "slippage_cost": 8.0,
         "signal": {
           "signal_level": "S",
           "signal_text": "S级趋势突破",
           "score": 71.0,
-          "score_date": "2026-12-11"
+          "score_date": "2026-12-14"
         }
       },
       {
-        "trade_id": "14d743c6-c491-545b-b3b0-b05d6d3b674a",
-        "order_id": "5ae52a89-2c43-5ad8-925c-35f597041bf9",
-        "code": "002606",
-        "name": "大连电瓷",
-        "side": "BUY",
-        "quantity": 3200,
-        "reference_close": 12.88,
-        "execution_price": 12.89,
-        "gross_amount": 41248.0,
-        "commission": 12.37,
-        "stamp_tax": 0.0,
-        "transfer_fee": 0.41,
-        "slippage_cost": 32.0,
-        "signal": {
-          "signal_level": "S",
-          "signal_text": "S级趋势突破",
-          "score": 78.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "1a4c013a-0ac4-59d8-bf4b-bb2953e50969",
-        "order_id": "e2ead50a-8a68-5b16-a5b8-536cb9dbb975",
-        "code": "600120",
-        "name": "浙江东方",
-        "side": "BUY",
-        "quantity": 8900,
-        "reference_close": 4.7,
-        "execution_price": 4.7,
-        "gross_amount": 41830.0,
-        "commission": 12.55,
-        "stamp_tax": 0.0,
-        "transfer_fee": 0.42,
-        "slippage_cost": 0.0,
-        "signal": {
-          "signal_level": "S",
-          "signal_text": "S级趋势突破",
-          "score": 79.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "1b7cf626-22a3-5d3d-94d8-b110d274b328",
-        "order_id": "6fcdb646-0614-572f-a20e-7495dfdf7d3c",
-        "code": "301222",
-        "name": "浙江恒威",
-        "side": "BUY",
-        "quantity": 1800,
-        "reference_close": 22.56,
-        "execution_price": 22.57,
-        "gross_amount": 40626.0,
-        "commission": 12.19,
-        "stamp_tax": 0.0,
-        "transfer_fee": 0.41,
-        "slippage_cost": 18.0,
-        "signal": {
-          "signal_level": "S",
-          "signal_text": "S级趋势突破",
-          "score": 73.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "2954a35f-b4e2-5ef6-8a22-fd5444b64af1",
-        "order_id": "8d56891f-cbe1-5149-b6bd-8feae3292600",
-        "code": "601021",
-        "name": "春秋航空",
-        "side": "BUY",
-        "quantity": 400,
-        "reference_close": 46.3,
-        "execution_price": 46.32,
-        "gross_amount": 18528.0,
-        "commission": 5.56,
-        "stamp_tax": 0.0,
-        "transfer_fee": 0.19,
-        "slippage_cost": 8.0,
-        "signal": {
-          "signal_level": "S",
-          "signal_text": "S级趋势突破",
-          "score": 84.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "33752f83-6324-5b71-b5cf-902c282e7e28",
-        "order_id": "1d78d7fe-b2ad-5f31-8149-0db09a1fa77f",
-        "code": "000070",
-        "name": "特发信息",
-        "side": "BUY",
-        "quantity": 1700,
-        "reference_close": 12.3,
-        "execution_price": 12.31,
-        "gross_amount": 20927.0,
-        "commission": 6.28,
-        "stamp_tax": 0.0,
-        "transfer_fee": 0.21,
-        "slippage_cost": 17.0,
-        "signal": {
-          "signal_level": "S",
-          "signal_text": "S级趋势突破",
-          "score": 75.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "37812ed0-ddc9-5fe2-b07b-8766693f5206",
-        "order_id": "8ae206ba-11a7-52f7-817a-a5d5f841c95b",
-        "code": "002657",
-        "name": "中科金财",
+        "trade_id": "15fef89c-a546-5ed3-90de-df7d97d170d0",
+        "order_id": "d2b280f1-4d57-5e54-a74a-a76f93de92a9",
+        "code": "688303",
+        "name": "大全能源",
         "side": "BUY",
         "quantity": 1400,
-        "reference_close": 14.87,
-        "execution_price": 14.88,
-        "gross_amount": 20832.0,
-        "commission": 6.25,
+        "reference_close": 17.76,
+        "execution_price": 17.77,
+        "gross_amount": 24878.0,
+        "commission": 7.46,
         "stamp_tax": 0.0,
-        "transfer_fee": 0.21,
+        "transfer_fee": 0.25,
         "slippage_cost": 14.0,
         "signal": {
           "signal_level": "S",
           "signal_text": "S级趋势突破",
+          "score": 80.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "16d31bf8-3a4d-51ad-bd7a-ef8743c76c23",
+        "order_id": "bdfb1406-0513-5c7d-9845-b53c2e44d27d",
+        "code": "603307",
+        "name": "扬州金泉",
+        "side": "BUY",
+        "quantity": 900,
+        "reference_close": 25.9,
+        "execution_price": 25.91,
+        "gross_amount": 23319.0,
+        "commission": 7.0,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.23,
+        "slippage_cost": 9.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
           "score": 77.0,
-          "score_date": "2026-12-11"
+          "score_date": "2026-12-14"
         }
       },
       {
-        "trade_id": "56726af1-62ea-5036-9e95-9271803625d7",
-        "order_id": "d0a38de0-ae2c-56e7-967e-cd0799ac88e0",
-        "code": "002010",
-        "name": "传化智联",
+        "trade_id": "1bc61b3d-c838-56cd-97ed-127d13177f75",
+        "order_id": "0903efd8-72cc-5416-838b-cfdd294b6f4d",
+        "code": "600356",
+        "name": "恒丰纸业",
         "side": "BUY",
-        "quantity": 4400,
-        "reference_close": 4.73,
-        "execution_price": 4.73,
-        "gross_amount": 20812.0,
-        "commission": 6.24,
+        "quantity": 2000,
+        "reference_close": 11.98,
+        "execution_price": 11.99,
+        "gross_amount": 23980.0,
+        "commission": 7.19,
         "stamp_tax": 0.0,
-        "transfer_fee": 0.21,
-        "slippage_cost": 0.0,
-        "signal": {
-          "signal_level": "S",
-          "signal_text": "S级趋势突破",
-          "score": 75.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "69e82652-aa96-5ef5-9e0c-756184ff7952",
-        "order_id": "7692bc62-41b8-599c-ae87-0be339d6cbb1",
-        "code": "002746",
-        "name": "仙坛股份",
-        "side": "BUY",
-        "quantity": 3200,
-        "reference_close": 6.45,
-        "execution_price": 6.45,
-        "gross_amount": 20640.0,
-        "commission": 6.19,
-        "stamp_tax": 0.0,
-        "transfer_fee": 0.21,
-        "slippage_cost": 0.0,
-        "signal": {
-          "signal_level": "S",
-          "signal_text": "S级趋势突破",
-          "score": 70.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "6b8244f0-88ed-595e-bbee-dec02bcd320a",
-        "order_id": "0e1112ca-d711-5638-9f23-b93e04159e4d",
-        "code": "301239",
-        "name": "普瑞眼科",
-        "side": "BUY",
-        "quantity": 500,
-        "reference_close": 35.8,
-        "execution_price": 35.82,
-        "gross_amount": 17910.0,
-        "commission": 5.37,
-        "stamp_tax": 0.0,
-        "transfer_fee": 0.18,
-        "slippage_cost": 10.0,
-        "signal": {
-          "signal_level": "S",
-          "signal_text": "S级趋势突破",
-          "score": 79.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "73f39969-3155-5fd3-b397-b8e7a4c69f3a",
-        "order_id": "753493ba-c782-5601-a485-910e2489959b",
-        "code": "001221",
-        "name": "悍高集团",
-        "side": "BUY",
-        "quantity": 400,
-        "reference_close": 44.19,
-        "execution_price": 44.21,
-        "gross_amount": 17684.0,
-        "commission": 5.31,
-        "stamp_tax": 0.0,
-        "transfer_fee": 0.18,
-        "slippage_cost": 8.0,
-        "signal": {
-          "signal_level": "S",
-          "signal_text": "S级趋势突破",
-          "score": 70.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "7456fb1c-45cc-5ebc-b58a-d70d039a0f16",
-        "order_id": "955b60f7-d2ea-5a68-8b8a-c55f8037720c",
-        "code": "603112",
-        "name": "华翔股份",
-        "side": "BUY",
-        "quantity": 2700,
-        "reference_close": 23.04,
-        "execution_price": 23.05,
-        "gross_amount": 62235.0,
-        "commission": 18.67,
-        "stamp_tax": 0.0,
-        "transfer_fee": 0.62,
-        "slippage_cost": 27.0,
+        "transfer_fee": 0.24,
+        "slippage_cost": 20.0,
         "signal": {
           "signal_level": "S",
           "signal_text": "S级趋势突破",
           "score": 73.0,
-          "score_date": "2026-12-11"
+          "score_date": "2026-12-14"
         }
       },
       {
-        "trade_id": "974a1743-df69-5838-aeb9-821a92238e10",
-        "order_id": "670591d8-b977-5362-a527-08695ea9643b",
-        "code": "002507",
-        "name": "涪陵榨菜",
+        "trade_id": "2cf06a2d-2e6f-5af1-9090-3c59dcc83570",
+        "order_id": "5de102ed-2176-50ec-b0f6-1c148ec0dfcd",
+        "code": "600315",
+        "name": "上海家化",
+        "side": "BUY",
+        "quantity": 200,
+        "reference_close": 19.56,
+        "execution_price": 19.57,
+        "gross_amount": 3914.0,
+        "commission": 5.0,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.04,
+        "slippage_cost": 2.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 71.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "2d5c17bf-2331-55eb-85d5-f4dbfc6b154e",
+        "order_id": "31da71ba-860a-5df9-8dda-f5e91d53cef5",
+        "code": "600350",
+        "name": "山东高速",
+        "side": "BUY",
+        "quantity": 2300,
+        "reference_close": 10.62,
+        "execution_price": 10.63,
+        "gross_amount": 24449.0,
+        "commission": 7.33,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.24,
+        "slippage_cost": 23.0,
+        "signal": {
+          "signal_level": "A",
+          "signal_text": "A级超跌反弹",
+          "score": 52.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "46a83f57-fbcd-5994-9a36-6cd088b57190",
+        "order_id": "687c55a4-050c-509b-8ce2-07e64d09771b",
+        "code": "000088",
+        "name": "盐田港",
+        "side": "BUY",
+        "quantity": 5200,
+        "reference_close": 4.8,
+        "execution_price": 4.8,
+        "gross_amount": 24960.0,
+        "commission": 7.49,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.25,
+        "slippage_cost": 0.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 71.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "46df8c03-1e72-5ee9-bd33-4ca0aad918cc",
+        "order_id": "6954d044-d7e6-5f0c-bd68-b25bdca2f328",
+        "code": "300915",
+        "name": "海融科技",
+        "side": "BUY",
+        "quantity": 1000,
+        "reference_close": 23.42,
+        "execution_price": 23.43,
+        "gross_amount": 23430.0,
+        "commission": 7.03,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.23,
+        "slippage_cost": 10.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 87.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "4c7b475e-474a-53a8-a4d7-8d700b0aa46f",
+        "order_id": "c25b7fcd-689c-5850-829f-483ba1ff120a",
+        "code": "300374",
+        "name": "中铁装配",
+        "side": "BUY",
+        "quantity": 2800,
+        "reference_close": 8.68,
+        "execution_price": 8.68,
+        "gross_amount": 24304.0,
+        "commission": 7.29,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.24,
+        "slippage_cost": 0.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 70.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "62ff1cff-9bd3-551d-923a-70c142770bfd",
+        "order_id": "6efe09ab-1264-5280-89ae-84ed68d59079",
+        "code": "603049",
+        "name": "中策橡胶",
+        "side": "BUY",
+        "quantity": 600,
+        "reference_close": 39.4,
+        "execution_price": 39.42,
+        "gross_amount": 23652.0,
+        "commission": 7.1,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.24,
+        "slippage_cost": 12.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 80.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "6d6fa080-2b7a-5476-9392-497062c0f9f1",
+        "order_id": "e0b0095a-4c20-55a3-85f6-4615f9687a62",
+        "code": "603091",
+        "name": "众鑫股份",
+        "side": "BUY",
+        "quantity": 500,
+        "reference_close": 46.5,
+        "execution_price": 46.52,
+        "gross_amount": 23260.0,
+        "commission": 6.98,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.23,
+        "slippage_cost": 10.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 74.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "6fad2689-27cf-5cae-92d7-69ab9417ce72",
+        "order_id": "d410f31e-1268-5a91-9a3b-1567da46df8a",
+        "code": "600057",
+        "name": "厦门象屿",
+        "side": "BUY",
+        "quantity": 4000,
+        "reference_close": 6.13,
+        "execution_price": 6.13,
+        "gross_amount": 24520.0,
+        "commission": 7.36,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.25,
+        "slippage_cost": 0.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 74.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "90bf0732-0978-5c4d-8772-52c8bb197a06",
+        "order_id": "d5445348-b6d0-5796-bd18-d9460351e9ee",
+        "code": "603915",
+        "name": "国茂股份",
+        "side": "BUY",
+        "quantity": 1300,
+        "reference_close": 18.65,
+        "execution_price": 18.66,
+        "gross_amount": 24258.0,
+        "commission": 7.28,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.24,
+        "slippage_cost": 13.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 75.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "a7364793-85c9-5791-9f49-439913974813",
+        "order_id": "73592d31-fd0b-5928-92a1-8bb2ecfbaa82",
+        "code": "000888",
+        "name": "峨眉山Ａ",
+        "side": "BUY",
+        "quantity": 1500,
+        "reference_close": 15.92,
+        "execution_price": 15.93,
+        "gross_amount": 23895.0,
+        "commission": 7.17,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.24,
+        "slippage_cost": 15.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 71.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "a8903fd7-f8f2-53cb-aea8-4b8b768c680d",
+        "order_id": "fc762602-0037-560c-ace2-4f4e90cea64a",
+        "code": "603238",
+        "name": "诺邦股份",
+        "side": "BUY",
+        "quantity": 2300,
+        "reference_close": 10.75,
+        "execution_price": 10.76,
+        "gross_amount": 24748.0,
+        "commission": 7.42,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.25,
+        "slippage_cost": 23.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 71.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "a9f50e43-ef94-5d13-ae19-793b846c6415",
+        "order_id": "328433bb-5f44-5331-bf2f-baa58396d64a",
+        "code": "002498",
+        "name": "汉缆股份",
+        "side": "BUY",
+        "quantity": 4600,
+        "reference_close": 5.38,
+        "execution_price": 5.38,
+        "gross_amount": 24748.0,
+        "commission": 7.42,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.25,
+        "slippage_cost": 0.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 70.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "acf30a5f-3e9b-5e59-8fa1-46ceaa3d6337",
+        "order_id": "6f4da9e4-1f45-5b64-8c00-bbb97239fecc",
+        "code": "603112",
+        "name": "华翔股份",
+        "side": "BUY",
+        "quantity": 500,
+        "reference_close": 23.4,
+        "execution_price": 23.41,
+        "gross_amount": 11705.0,
+        "commission": 5.0,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.12,
+        "slippage_cost": 5.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 73.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "aed190fb-9a47-54de-93d3-d582b2902e55",
+        "order_id": "acb169fa-e084-5361-a514-474367aa4e7b",
+        "code": "002928",
+        "name": "华夏航空",
+        "side": "BUY",
+        "quantity": 3600,
+        "reference_close": 6.9,
+        "execution_price": 6.9,
+        "gross_amount": 24840.0,
+        "commission": 7.45,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.25,
+        "slippage_cost": 0.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 79.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "ba5f3b96-a0ee-58d7-a1e0-838e26d58503",
+        "order_id": "20786ffd-8ef1-57a3-a2b8-10e7d8a4c509",
+        "code": "002606",
+        "name": "大连电瓷",
+        "side": "BUY",
+        "quantity": 600,
+        "reference_close": 13.15,
+        "execution_price": 13.16,
+        "gross_amount": 7896.0,
+        "commission": 5.0,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.08,
+        "slippage_cost": 6.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 73.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "c1fd7071-e214-5fd4-b795-99e8db283ed2",
+        "order_id": "a78f44c0-3274-51b2-8642-3e038576b1f5",
+        "code": "002984",
+        "name": "森麒麟",
         "side": "BUY",
         "quantity": 1600,
-        "reference_close": 12.51,
-        "execution_price": 12.52,
-        "gross_amount": 20032.0,
-        "commission": 6.01,
+        "reference_close": 14.74,
+        "execution_price": 14.75,
+        "gross_amount": 23600.0,
+        "commission": 7.08,
         "stamp_tax": 0.0,
-        "transfer_fee": 0.2,
+        "transfer_fee": 0.24,
         "slippage_cost": 16.0,
         "signal": {
           "signal_level": "S",
           "signal_text": "S级趋势突破",
           "score": 71.0,
-          "score_date": "2026-12-11"
+          "score_date": "2026-12-14"
         }
       },
       {
-        "trade_id": "b0c9a252-69d8-540c-ab2f-231f2f0b041a",
-        "order_id": "79507479-1369-50d2-a018-9dd9a5584450",
-        "code": "002191",
-        "name": "劲嘉股份",
+        "trade_id": "d3f1e817-21b0-5965-9efa-41870f378b2e",
+        "order_id": "38d63012-c9e6-5788-9e51-39fc55cc2917",
+        "code": "002406",
+        "name": "远东传动",
         "side": "BUY",
-        "quantity": 6100,
-        "reference_close": 3.44,
-        "execution_price": 3.44,
-        "gross_amount": 20984.0,
-        "commission": 6.3,
+        "quantity": 3800,
+        "reference_close": 6.43,
+        "execution_price": 6.43,
+        "gross_amount": 24434.0,
+        "commission": 7.33,
         "stamp_tax": 0.0,
-        "transfer_fee": 0.21,
-        "slippage_cost": 0.0,
-        "signal": {
-          "signal_level": "S",
-          "signal_text": "S级趋势突破",
-          "score": 72.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "c6cdcc82-eee8-5e18-b130-0c21659ea0e2",
-        "order_id": "7c7b7273-9e04-55c8-a884-5cd49435a218",
-        "code": "600930",
-        "name": "华电新能",
-        "side": "BUY",
-        "quantity": 4900,
-        "reference_close": 4.27,
-        "execution_price": 4.27,
-        "gross_amount": 20923.0,
-        "commission": 6.28,
-        "stamp_tax": 0.0,
-        "transfer_fee": 0.21,
-        "slippage_cost": 0.0,
-        "signal": {
-          "signal_level": "S",
-          "signal_text": "S级趋势突破",
-          "score": 70.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "c75471fb-0eae-54b3-a1da-95263ac1955a",
-        "order_id": "cdf56338-c7de-5e17-a42f-7d93f78d778a",
-        "code": "002456",
-        "name": "欧菲光",
-        "side": "BUY",
-        "quantity": 3400,
-        "reference_close": 6.14,
-        "execution_price": 6.14,
-        "gross_amount": 20876.0,
-        "commission": 6.26,
-        "stamp_tax": 0.0,
-        "transfer_fee": 0.21,
-        "slippage_cost": 0.0,
-        "signal": {
-          "signal_level": "S",
-          "signal_text": "S级趋势突破",
-          "score": 74.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "c955c4a5-90bc-5c3a-85de-a88c7a11626e",
-        "order_id": "2618de94-598a-5fca-a26c-8ee01a1a343b",
-        "code": "603899",
-        "name": "晨光股份",
-        "side": "BUY",
-        "quantity": 800,
-        "reference_close": 25.26,
-        "execution_price": 25.27,
-        "gross_amount": 20216.0,
-        "commission": 6.06,
-        "stamp_tax": 0.0,
-        "transfer_fee": 0.2,
-        "slippage_cost": 8.0,
-        "signal": {
-          "signal_level": "S",
-          "signal_text": "S级趋势突破",
-          "score": 73.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "d96f2e3c-f15f-5d9f-b124-4251339f866c",
-        "order_id": "580de619-900d-5cfa-b2bf-e23af5933a9d",
-        "code": "603711",
-        "name": "香飘飘",
-        "side": "BUY",
-        "quantity": 1700,
-        "reference_close": 12.35,
-        "execution_price": 12.36,
-        "gross_amount": 21012.0,
-        "commission": 6.3,
-        "stamp_tax": 0.0,
-        "transfer_fee": 0.21,
-        "slippage_cost": 17.0,
-        "signal": {
-          "signal_level": "S",
-          "signal_text": "S级趋势突破",
-          "score": 74.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "f35b5011-a452-521a-a784-f5a4402bd3b6",
-        "order_id": "91fa26d1-1df5-53ed-a65c-4a1a1fe180ef",
-        "code": "002099",
-        "name": "海翔药业",
-        "side": "BUY",
-        "quantity": 3100,
-        "reference_close": 6.71,
-        "execution_price": 6.71,
-        "gross_amount": 20801.0,
-        "commission": 6.24,
-        "stamp_tax": 0.0,
-        "transfer_fee": 0.21,
+        "transfer_fee": 0.24,
         "slippage_cost": 0.0,
         "signal": {
           "signal_level": "S",
           "signal_text": "S级趋势突破",
           "score": 75.0,
-          "score_date": "2026-12-11"
+          "score_date": "2026-12-14"
         }
       },
       {
-        "trade_id": "f9a449ef-f48e-5c0b-b287-1063b234fafe",
-        "order_id": "570dd867-d293-5f7a-bde1-6980d2e920ed",
-        "code": "688169",
-        "name": "石头科技",
+        "trade_id": "dd956356-4f1e-5daf-944e-694e0eb2363b",
+        "order_id": "c3c3ea2f-7afa-5716-824d-36803e35f93e",
+        "code": "688311",
+        "name": "盟升电子",
         "side": "BUY",
-        "quantity": 100,
-        "reference_close": 169.49,
-        "execution_price": 169.57,
-        "gross_amount": 16957.0,
-        "commission": 5.09,
+        "quantity": 1000,
+        "reference_close": 23.4,
+        "execution_price": 23.41,
+        "gross_amount": 23410.0,
+        "commission": 7.02,
         "stamp_tax": 0.0,
-        "transfer_fee": 0.17,
-        "slippage_cost": 8.0,
+        "transfer_fee": 0.23,
+        "slippage_cost": 10.0,
         "signal": {
           "signal_level": "S",
           "signal_text": "S级趋势突破",
-          "score": 82.0,
-          "score_date": "2026-12-11"
+          "score": 72.0,
+          "score_date": "2026-12-14"
         }
       },
       {
-        "trade_id": "faedbbf6-06f0-5ce0-93ea-f9e5a851beb6",
-        "order_id": "9927f5bd-6a70-5332-9518-0ebf9015eaa1",
+        "trade_id": "e2030cf5-5777-5c8f-823e-28441f09e0e7",
+        "order_id": "a229c47b-73f3-5149-86b1-6c52c1e96614",
         "code": "603889",
         "name": "新澳股份",
         "side": "BUY",
-        "quantity": 2800,
-        "reference_close": 7.47,
-        "execution_price": 7.47,
-        "gross_amount": 20916.0,
-        "commission": 6.27,
+        "quantity": 400,
+        "reference_close": 7.59,
+        "execution_price": 7.59,
+        "gross_amount": 3036.0,
+        "commission": 5.0,
         "stamp_tax": 0.0,
-        "transfer_fee": 0.21,
+        "transfer_fee": 0.03,
         "slippage_cost": 0.0,
         "signal": {
           "signal_level": "S",
           "signal_text": "S级趋势突破",
           "score": 83.0,
-          "score_date": "2026-12-11"
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "e9829351-5be4-5cc7-9dbf-7817d6484b37",
+        "order_id": "433bcd62-0a9d-50fa-865c-7e5a41c391e8",
+        "code": "002010",
+        "name": "传化智联",
+        "side": "BUY",
+        "quantity": 900,
+        "reference_close": 4.7,
+        "execution_price": 4.7,
+        "gross_amount": 4230.0,
+        "commission": 5.0,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.04,
+        "slippage_cost": 0.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 72.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "f1087088-00e1-529c-b5b0-2ebb6543436e",
+        "order_id": "7bddf739-d22b-5ed1-901d-05160649a783",
+        "code": "603408",
+        "name": "建霖家居",
+        "side": "BUY",
+        "quantity": 1900,
+        "reference_close": 12.63,
+        "execution_price": 12.64,
+        "gross_amount": 24016.0,
+        "commission": 7.2,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.24,
+        "slippage_cost": 19.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 72.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "fa43fc3e-ad56-51fc-ac91-1edbd661985d",
+        "order_id": "73c62254-bcc8-5e7a-81de-c96ae4c22233",
+        "code": "603885",
+        "name": "吉祥航空",
+        "side": "BUY",
+        "quantity": 2200,
+        "reference_close": 10.95,
+        "execution_price": 10.96,
+        "gross_amount": 24112.0,
+        "commission": 7.23,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.24,
+        "slippage_cost": 22.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 81.0,
+          "score_date": "2026-12-14"
         }
       }
     ],
     "sells": [
       {
-        "trade_id": "06e0f946-284f-537a-8057-e94409e33f98",
-        "order_id": "127f1e15-75d9-5938-80ad-80e5cf11cb27",
-        "code": "300741",
-        "name": "华宝股份",
+        "trade_id": "13dba354-696b-5f58-b860-dec679a86b38",
+        "order_id": "b4e19ea6-e9da-59c3-b298-353710bdfb03",
+        "code": "002456",
+        "name": "欧菲光",
         "side": "SELL",
-        "quantity": 1800,
-        "reference_close": 24.73,
-        "execution_price": 24.72,
-        "gross_amount": 44496.0,
-        "commission": 13.35,
-        "stamp_tax": 22.25,
-        "transfer_fee": 0.44,
-        "slippage_cost": 18.0,
-        "signal": {
-          "signal_level": "S",
-          "signal_text": "S级趋势突破",
-          "score": 70.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "0e4cc9c2-f3fe-534a-825a-5f17acaa2b64",
-        "order_id": "89114af5-3b89-587f-9125-ed44ab81eb42",
-        "code": "301638",
-        "name": "南网数字",
-        "side": "SELL",
-        "quantity": 800,
-        "reference_close": 19.83,
-        "execution_price": 19.82,
-        "gross_amount": 15856.0,
-        "commission": 5.0,
-        "stamp_tax": 7.93,
-        "transfer_fee": 0.16,
-        "slippage_cost": 8.0,
-        "signal": {
-          "signal_level": "S",
-          "signal_text": "S级趋势突破",
-          "score": 72.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "4e21f414-3ead-5f29-ac2b-c1fce65b4c66",
-        "order_id": "7f1dcda3-6f1f-55a7-a466-cbb385f52eb3",
-        "code": "600356",
-        "name": "恒丰纸业",
-        "side": "SELL",
-        "quantity": 3000,
-        "reference_close": 12.95,
-        "execution_price": 12.94,
-        "gross_amount": 38820.0,
-        "commission": 11.65,
-        "stamp_tax": 19.41,
-        "transfer_fee": 0.39,
-        "slippage_cost": 30.0,
-        "signal": {
-          "signal_level": "D",
-          "signal_text": "D级暂不参与",
-          "score": 68.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "5d55ccc7-1a72-5f6e-8df6-2ac2f6adab4b",
-        "order_id": "057cfe6d-dfa7-5a12-9c17-d723243177ff",
-        "code": "600983",
-        "name": "惠而浦",
-        "side": "SELL",
-        "quantity": 1500,
-        "reference_close": 10.1,
-        "execution_price": 10.09,
-        "gross_amount": 15135.0,
-        "commission": 5.0,
-        "stamp_tax": 7.57,
-        "transfer_fee": 0.15,
-        "slippage_cost": 15.0,
-        "signal": {
-          "signal_level": "S",
-          "signal_text": "S级趋势突破",
-          "score": 70.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "5d5e9358-6118-5d83-881e-79d200488915",
-        "order_id": "ced9d0de-060b-5ca5-b44a-e9a75c98405c",
-        "code": "601369",
-        "name": "陕鼓动力",
-        "side": "SELL",
-        "quantity": 5500,
-        "reference_close": 6.86,
-        "execution_price": 6.86,
-        "gross_amount": 37730.0,
-        "commission": 11.32,
-        "stamp_tax": 18.87,
-        "transfer_fee": 0.38,
+        "quantity": 3400,
+        "reference_close": 5.7,
+        "execution_price": 5.7,
+        "gross_amount": 19380.0,
+        "commission": 5.81,
+        "stamp_tax": 9.69,
+        "transfer_fee": 0.19,
         "slippage_cost": 0.0,
         "signal": {
           "signal_level": "D",
           "signal_text": "D级暂不参与",
-          "score": 62.0,
-          "score_date": "2026-12-11"
+          "score": 69.0,
+          "score_date": "2026-12-14"
         }
       },
       {
-        "trade_id": "662e1aaf-b01f-5fe4-adf9-73fa7fe60e3a",
-        "order_id": "53660ba6-817a-50f2-8fb0-93f517aad446",
-        "code": "603173",
-        "name": "福斯达",
+        "trade_id": "14291131-d6ef-52cb-9a80-d2a5e684fe7f",
+        "order_id": "edbb00c6-0e92-5824-890f-3803f3627dd9",
+        "code": "001221",
+        "name": "悍高集团",
         "side": "SELL",
-        "quantity": 1000,
-        "reference_close": 35.07,
-        "execution_price": 35.05,
-        "gross_amount": 35050.0,
-        "commission": 10.52,
-        "stamp_tax": 17.53,
-        "transfer_fee": 0.35,
-        "slippage_cost": 20.0,
+        "quantity": 400,
+        "reference_close": 44.5,
+        "execution_price": 44.48,
+        "gross_amount": 17792.0,
+        "commission": 5.34,
+        "stamp_tax": 8.9,
+        "transfer_fee": 0.18,
+        "slippage_cost": 8.0,
         "signal": {
           "signal_level": "D",
           "signal_text": "D级暂不参与",
-          "score": 67.0,
-          "score_date": "2026-12-11"
+          "score": 68.0,
+          "score_date": "2026-12-14"
         }
       },
       {
-        "trade_id": "6a69ee18-a094-527b-872d-c79b08cf62c2",
-        "order_id": "24ce7b9a-1ff5-5db9-9f65-7e430c268629",
-        "code": "601579",
-        "name": "会稽山",
+        "trade_id": "15a3d5c6-e963-5b89-afb0-d5e078704abf",
+        "order_id": "e0194b88-29db-5956-beda-57c01847ba16",
+        "code": "002191",
+        "name": "劲嘉股份",
         "side": "SELL",
-        "quantity": 1300,
-        "reference_close": 28.13,
-        "execution_price": 28.12,
-        "gross_amount": 36556.0,
-        "commission": 10.97,
-        "stamp_tax": 18.28,
-        "transfer_fee": 0.37,
-        "slippage_cost": 13.0,
+        "quantity": 6100,
+        "reference_close": 3.3,
+        "execution_price": 3.3,
+        "gross_amount": 20130.0,
+        "commission": 6.04,
+        "stamp_tax": 10.07,
+        "transfer_fee": 0.2,
+        "slippage_cost": 0.0,
         "signal": {
           "signal_level": "D",
           "signal_text": "D级暂不参与",
-          "score": 67.0,
-          "score_date": "2026-12-11"
+          "score": 72.0,
+          "score_date": "2026-12-14"
         }
       },
       {
-        "trade_id": "79c94e38-b99a-5397-a5d1-5e8a3217da79",
-        "order_id": "c1a80fbe-fb87-5cc1-bdcd-e4eb40f362bd",
-        "code": "300542",
-        "name": "新晨科技",
+        "trade_id": "1824493b-dfc7-5485-baaa-5c356b97aa3d",
+        "order_id": "3f99e6a9-508b-5d1d-83c6-32850e9ff9ad",
+        "code": "600933",
+        "name": "爱柯迪",
         "side": "SELL",
-        "quantity": 3300,
-        "reference_close": 10.75,
-        "execution_price": 10.74,
-        "gross_amount": 35442.0,
-        "commission": 10.63,
-        "stamp_tax": 17.72,
-        "transfer_fee": 0.35,
-        "slippage_cost": 33.0,
+        "quantity": 1200,
+        "reference_close": 17.59,
+        "execution_price": 17.58,
+        "gross_amount": 21096.0,
+        "commission": 6.33,
+        "stamp_tax": 10.55,
+        "transfer_fee": 0.21,
+        "slippage_cost": 12.0,
         "signal": {
           "signal_level": "D",
           "signal_text": "D级暂不参与",
-          "score": 76.0,
-          "score_date": "2026-12-11"
+          "score": 69.0,
+          "score_date": "2026-12-14"
         }
       },
       {
-        "trade_id": "7ec8ef02-4555-56bd-889e-de916b239848",
-        "order_id": "0898197b-6b57-511e-b09c-64dd56f92886",
-        "code": "600502",
-        "name": "安徽建工",
+        "trade_id": "2b16b67f-0de2-55b1-b767-97804e315118",
+        "order_id": "0e95dd1c-ca99-5dc9-a69a-a9f2166b8053",
+        "code": "600930",
+        "name": "华电新能",
         "side": "SELL",
-        "quantity": 10000,
-        "reference_close": 3.77,
-        "execution_price": 3.77,
-        "gross_amount": 37700.0,
-        "commission": 11.31,
-        "stamp_tax": 18.85,
-        "transfer_fee": 0.38,
+        "quantity": 4900,
+        "reference_close": 4.16,
+        "execution_price": 4.16,
+        "gross_amount": 20384.0,
+        "commission": 6.12,
+        "stamp_tax": 10.19,
+        "transfer_fee": 0.2,
         "slippage_cost": 0.0,
         "signal": {
           "signal_level": "D",
           "signal_text": "D级暂不参与",
           "score": 65.0,
-          "score_date": "2026-12-11"
+          "score_date": "2026-12-14"
         }
       },
       {
-        "trade_id": "90dc9fb6-51e8-5663-87f8-2333df3bb3e9",
-        "order_id": "1bc29907-4602-5290-9f80-c6e3c632f357",
-        "code": "603605",
-        "name": "珀莱雅",
+        "trade_id": "38fc9250-2125-5f6c-81a9-a7e6f3d034b3",
+        "order_id": "a6051cec-5688-50df-9c8f-6e3f9d66f572",
+        "code": "301239",
+        "name": "普瑞眼科",
         "side": "SELL",
-        "quantity": 700,
-        "reference_close": 52.17,
-        "execution_price": 52.14,
-        "gross_amount": 36498.0,
-        "commission": 10.95,
-        "stamp_tax": 18.25,
-        "transfer_fee": 0.36,
-        "slippage_cost": 21.0,
-        "signal": {
-          "signal_level": "D",
-          "signal_text": "D级暂不参与",
-          "score": 69.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "a00fa407-f7e0-555b-bbec-ce50be949ef9",
-        "order_id": "986df288-6ace-53ca-989a-60b0d8d7dbd0",
-        "code": "002627",
-        "name": "三峡旅游",
-        "side": "SELL",
-        "quantity": 2200,
-        "reference_close": 7.15,
-        "execution_price": 7.15,
-        "gross_amount": 15730.0,
-        "commission": 5.0,
-        "stamp_tax": 7.87,
-        "transfer_fee": 0.16,
-        "slippage_cost": 0.0,
-        "signal": {
-          "signal_level": "S",
-          "signal_text": "S级趋势突破",
-          "score": 75.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "a4f36780-7264-5290-b889-a5a107c5ee33",
-        "order_id": "05c46f0d-8814-538b-87d3-b45d4033020f",
-        "code": "600258",
-        "name": "首旅酒店",
-        "side": "SELL",
-        "quantity": 2400,
-        "reference_close": 14.96,
-        "execution_price": 14.95,
-        "gross_amount": 35880.0,
-        "commission": 10.76,
-        "stamp_tax": 17.94,
-        "transfer_fee": 0.36,
-        "slippage_cost": 24.0,
-        "signal": {
-          "signal_level": "D",
-          "signal_text": "D级暂不参与",
-          "score": 77.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "af5d4b09-4a36-56b5-b77f-e3b1bd51d034",
-        "order_id": "ae97de21-d9ac-5954-a519-4d1998d92add",
-        "code": "600933",
-        "name": "爱柯迪",
-        "side": "SELL",
-        "quantity": 1000,
-        "reference_close": 16.3,
-        "execution_price": 16.29,
-        "gross_amount": 16290.0,
-        "commission": 5.0,
-        "stamp_tax": 8.15,
-        "transfer_fee": 0.16,
+        "quantity": 500,
+        "reference_close": 35.3,
+        "execution_price": 35.28,
+        "gross_amount": 17640.0,
+        "commission": 5.29,
+        "stamp_tax": 8.82,
+        "transfer_fee": 0.18,
         "slippage_cost": 10.0,
         "signal": {
-          "signal_level": "S",
-          "signal_text": "S级趋势突破",
-          "score": 71.0,
-          "score_date": "2026-12-11"
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 79.0,
+          "score_date": "2026-12-14"
         }
       },
       {
-        "trade_id": "b08dbdba-3e7a-5842-a756-cae90aab1178",
-        "order_id": "bd522eb8-0523-5158-809c-5a5bd61c704e",
-        "code": "300662",
-        "name": "科锐国际",
+        "trade_id": "3b43485a-b9bb-5b6d-8848-c639664799dc",
+        "order_id": "70d19945-d224-55e9-8b3c-6852d5fe3d01",
+        "code": "002507",
+        "name": "涪陵榨菜",
         "side": "SELL",
         "quantity": 1600,
-        "reference_close": 22.29,
-        "execution_price": 22.28,
-        "gross_amount": 35648.0,
-        "commission": 10.69,
-        "stamp_tax": 17.82,
-        "transfer_fee": 0.36,
+        "reference_close": 12.42,
+        "execution_price": 12.41,
+        "gross_amount": 19856.0,
+        "commission": 5.96,
+        "stamp_tax": 9.93,
+        "transfer_fee": 0.2,
         "slippage_cost": 16.0,
         "signal": {
           "signal_level": "D",
           "signal_text": "D级暂不参与",
-          "score": 78.0,
-          "score_date": "2026-12-11"
+          "score": 69.0,
+          "score_date": "2026-12-14"
         }
       },
       {
-        "trade_id": "b86331b6-2e9b-5f41-a965-352db509d384",
-        "order_id": "f7911653-db61-50f9-8c3b-5c521387fb60",
-        "code": "603199",
-        "name": "九华旅游",
+        "trade_id": "3fe071e1-272f-59d9-9486-550ab9a2e492",
+        "order_id": "6f3f0d76-ba95-575d-b5bf-598dc0632833",
+        "code": "603711",
+        "name": "香飘飘",
         "side": "SELL",
-        "quantity": 900,
-        "reference_close": 37.23,
-        "execution_price": 37.21,
-        "gross_amount": 33489.0,
-        "commission": 10.05,
-        "stamp_tax": 16.74,
-        "transfer_fee": 0.33,
-        "slippage_cost": 18.0,
-        "signal": {
-          "signal_level": "D",
-          "signal_text": "D级暂不参与",
-          "score": 72.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "d0241487-61f3-5f71-a6e1-6aaccbad443e",
-        "order_id": "3aa1aba7-b39d-5db9-8454-565ca63d64de",
-        "code": "688651",
-        "name": "盛邦安全",
-        "side": "SELL",
-        "quantity": 600,
-        "reference_close": 27.06,
-        "execution_price": 27.05,
-        "gross_amount": 16230.0,
-        "commission": 5.0,
-        "stamp_tax": 8.12,
-        "transfer_fee": 0.16,
-        "slippage_cost": 6.0,
-        "signal": {
-          "signal_level": "S",
-          "signal_text": "S级趋势突破",
-          "score": 71.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "e351e30c-033c-5f2d-b6c6-44ea9e7973a5",
-        "order_id": "4278644c-81f4-5b67-bb51-e7ba5f436565",
-        "code": "000858",
-        "name": "五粮液",
-        "side": "SELL",
-        "quantity": 200,
-        "reference_close": 78.71,
-        "execution_price": 78.67,
-        "gross_amount": 15734.0,
-        "commission": 5.0,
-        "stamp_tax": 7.87,
-        "transfer_fee": 0.16,
-        "slippage_cost": 8.0,
-        "signal": {
-          "signal_level": "B",
-          "signal_text": "B级价值修复",
-          "score": 66.0,
-          "score_date": "2026-12-11"
-        }
-      },
-      {
-        "trade_id": "ec040c65-04e0-5a2e-b908-554e6fb47591",
-        "order_id": "7f577a6d-ad83-5b23-8c07-07f9e956d69a",
-        "code": "300475",
-        "name": "香农芯创",
-        "side": "SELL",
-        "quantity": 300,
-        "reference_close": 97.77,
-        "execution_price": 97.72,
-        "gross_amount": 29316.0,
-        "commission": 8.79,
-        "stamp_tax": 14.66,
-        "transfer_fee": 0.29,
-        "slippage_cost": 15.0,
+        "quantity": 1700,
+        "reference_close": 11.55,
+        "execution_price": 11.54,
+        "gross_amount": 19618.0,
+        "commission": 5.89,
+        "stamp_tax": 9.81,
+        "transfer_fee": 0.2,
+        "slippage_cost": 17.0,
         "signal": {
           "signal_level": "D",
           "signal_text": "D级暂不参与",
           "score": 67.0,
-          "score_date": "2026-12-11"
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "4c08349d-69be-57a0-bbfc-f32a4055c2cf",
+        "order_id": "96ed5c24-80ba-507a-aee6-841a172029c1",
+        "code": "002657",
+        "name": "中科金财",
+        "side": "SELL",
+        "quantity": 1400,
+        "reference_close": 14.95,
+        "execution_price": 14.94,
+        "gross_amount": 20916.0,
+        "commission": 6.27,
+        "stamp_tax": 10.46,
+        "transfer_fee": 0.21,
+        "slippage_cost": 14.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 72.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "5184514e-4e40-5127-96ed-b139fc56d0e9",
+        "order_id": "edc5c685-30ae-5d03-ab7d-18f4f0c9ecbb",
+        "code": "002627",
+        "name": "三峡旅游",
+        "side": "SELL",
+        "quantity": 2900,
+        "reference_close": 6.99,
+        "execution_price": 6.99,
+        "gross_amount": 20271.0,
+        "commission": 6.08,
+        "stamp_tax": 10.14,
+        "transfer_fee": 0.2,
+        "slippage_cost": 0.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 70.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "55fc0fc8-f8fd-55c3-ab65-4b7f00b1637f",
+        "order_id": "1fb398d9-9cfc-5ca0-95a7-558b5547d532",
+        "code": "600983",
+        "name": "惠而浦",
+        "side": "SELL",
+        "quantity": 2000,
+        "reference_close": 10.0,
+        "execution_price": 10.0,
+        "gross_amount": 20000.0,
+        "commission": 6.0,
+        "stamp_tax": 10.0,
+        "transfer_fee": 0.2,
+        "slippage_cost": 0.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 65.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "5a02a43f-0b27-59b3-9571-6491d640a729",
+        "order_id": "63933482-19ab-5a30-9a5b-a4015e3f6526",
+        "code": "301638",
+        "name": "南网数字",
+        "side": "SELL",
+        "quantity": 1000,
+        "reference_close": 18.85,
+        "execution_price": 18.84,
+        "gross_amount": 18840.0,
+        "commission": 5.65,
+        "stamp_tax": 9.42,
+        "transfer_fee": 0.19,
+        "slippage_cost": 10.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 67.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "7fcee6df-afc9-50f1-af2e-66981aebacc7",
+        "order_id": "7896f4e8-a9c0-5470-9fe1-69f4891ee645",
+        "code": "002099",
+        "name": "海翔药业",
+        "side": "SELL",
+        "quantity": 3100,
+        "reference_close": 6.75,
+        "execution_price": 6.75,
+        "gross_amount": 20925.0,
+        "commission": 6.28,
+        "stamp_tax": 10.46,
+        "transfer_fee": 0.21,
+        "slippage_cost": 0.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 75.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "80f943e0-f8d2-510a-a1ca-b53b5b67d5e5",
+        "order_id": "e87f806a-cf99-51f8-952d-cdf67f0c6358",
+        "code": "601021",
+        "name": "春秋航空",
+        "side": "SELL",
+        "quantity": 400,
+        "reference_close": 46.81,
+        "execution_price": 46.79,
+        "gross_amount": 18716.0,
+        "commission": 5.61,
+        "stamp_tax": 9.36,
+        "transfer_fee": 0.19,
+        "slippage_cost": 8.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 84.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "8bc8c5e8-f3e1-555f-b454-151c24970c83",
+        "order_id": "71ce01a7-6359-5166-9f87-caab8a3069bb",
+        "code": "000858",
+        "name": "五粮液",
+        "side": "SELL",
+        "quantity": 200,
+        "reference_close": 77.91,
+        "execution_price": 77.87,
+        "gross_amount": 15574.0,
+        "commission": 5.0,
+        "stamp_tax": 7.79,
+        "transfer_fee": 0.16,
+        "slippage_cost": 8.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 63.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "8f67c497-7ff7-50db-8947-712288658307",
+        "order_id": "3ff13abe-ea8f-53c5-b5bb-e69ceca2a309",
+        "code": "603899",
+        "name": "晨光股份",
+        "side": "SELL",
+        "quantity": 800,
+        "reference_close": 25.31,
+        "execution_price": 25.3,
+        "gross_amount": 20240.0,
+        "commission": 6.07,
+        "stamp_tax": 10.12,
+        "transfer_fee": 0.2,
+        "slippage_cost": 8.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 71.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "a0a65843-fee5-5dbf-8db0-c8d97c7ceb4c",
+        "order_id": "9248d099-c897-5167-b457-1dc55820e6c9",
+        "code": "688169",
+        "name": "石头科技",
+        "side": "SELL",
+        "quantity": 100,
+        "reference_close": 174.78,
+        "execution_price": 174.69,
+        "gross_amount": 17469.0,
+        "commission": 5.24,
+        "stamp_tax": 8.73,
+        "transfer_fee": 0.17,
+        "slippage_cost": 9.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 72.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "b196eaf0-01c6-5c05-88cd-7585df93c9cd",
+        "order_id": "9744e624-5bde-587e-8dee-a14966d48310",
+        "code": "600120",
+        "name": "浙江东方",
+        "side": "SELL",
+        "quantity": 8900,
+        "reference_close": 4.44,
+        "execution_price": 4.44,
+        "gross_amount": 39516.0,
+        "commission": 11.85,
+        "stamp_tax": 19.76,
+        "transfer_fee": 0.4,
+        "slippage_cost": 0.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 72.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "b9e33e2f-ae0a-5ab3-9a91-413445aea1e8",
+        "order_id": "ccebc0b8-51d7-54ef-ba68-2187a25789f5",
+        "code": "002746",
+        "name": "仙坛股份",
+        "side": "SELL",
+        "quantity": 3200,
+        "reference_close": 6.4,
+        "execution_price": 6.4,
+        "gross_amount": 20480.0,
+        "commission": 6.14,
+        "stamp_tax": 10.24,
+        "transfer_fee": 0.2,
+        "slippage_cost": 0.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 68.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "d9276a2f-93ba-58a1-9d43-df27e9007d43",
+        "order_id": "6c29153b-556e-543a-8287-6f068cbf9c4a",
+        "code": "300741",
+        "name": "华宝股份",
+        "side": "SELL",
+        "quantity": 2500,
+        "reference_close": 22.59,
+        "execution_price": 22.58,
+        "gross_amount": 56450.0,
+        "commission": 16.94,
+        "stamp_tax": 28.23,
+        "transfer_fee": 0.56,
+        "slippage_cost": 25.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 63.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "dbbe4108-0592-57f1-a85d-7d164f162c3f",
+        "order_id": "a97c9255-19a4-5188-adb7-c870d71bc5d8",
+        "code": "688651",
+        "name": "盛邦安全",
+        "side": "SELL",
+        "quantity": 700,
+        "reference_close": 25.99,
+        "execution_price": 25.98,
+        "gross_amount": 18186.0,
+        "commission": 5.46,
+        "stamp_tax": 9.09,
+        "transfer_fee": 0.18,
+        "slippage_cost": 7.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 66.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "f1110418-d2bc-58f0-bb4c-881f2a53d3a4",
+        "order_id": "e930018f-7787-5e17-8e35-3f91135ebd61",
+        "code": "301222",
+        "name": "浙江恒威",
+        "side": "SELL",
+        "quantity": 1800,
+        "reference_close": 22.52,
+        "execution_price": 22.51,
+        "gross_amount": 40518.0,
+        "commission": 12.16,
+        "stamp_tax": 20.26,
+        "transfer_fee": 0.41,
+        "slippage_cost": 18.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 79.0,
+          "score_date": "2026-12-14"
+        }
+      },
+      {
+        "trade_id": "fb2d2e07-b687-5bc2-957d-fed41fa29fe9",
+        "order_id": "60c2be87-6498-5444-8754-c42364d91370",
+        "code": "000070",
+        "name": "特发信息",
+        "side": "SELL",
+        "quantity": 1700,
+        "reference_close": 12.12,
+        "execution_price": 12.11,
+        "gross_amount": 20587.0,
+        "commission": 6.18,
+        "stamp_tax": 10.29,
+        "transfer_fee": 0.21,
+        "slippage_cost": 17.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 70.0,
+          "score_date": "2026-12-14"
         }
       }
     ]
@@ -841,965 +1051,1085 @@
     {
       "code": "603112",
       "name": "华翔股份",
-      "quantity": 2700,
-      "sellable_quantity": 0,
-      "average_cost": 23.06,
-      "close": 23.04,
-      "market_value": 62208.0,
-      "unrealized_pnl": -54.0,
-      "weight_pct": 8.449608377738896,
+      "quantity": 3200,
+      "sellable_quantity": 2700,
+      "average_cost": 23.12,
+      "close": 23.4,
+      "market_value": 74880.0,
+      "unrealized_pnl": 896.0,
+      "weight_pct": 10.335762946184936,
       "signal": {
-        "signal_level": "S",
-        "signal_text": "S级趋势突破",
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
         "score": 73.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "300741",
-      "name": "华宝股份",
-      "quantity": 2500,
-      "sellable_quantity": 2500,
-      "average_cost": 25.4,
-      "close": 24.73,
-      "market_value": 61825.0,
-      "unrealized_pnl": -1675.0,
-      "weight_pct": 8.397586129657073,
-      "signal": {
-        "signal_level": "D",
-        "signal_text": "D级暂不参与",
-        "score": 63.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "600120",
-      "name": "浙江东方",
-      "quantity": 8900,
-      "sellable_quantity": 0,
-      "average_cost": 4.7,
-      "close": 4.7,
-      "market_value": 41830.0,
-      "unrealized_pnl": 0.0,
-      "weight_pct": 5.681698791808417,
-      "signal": {
-        "signal_level": "D",
-        "signal_text": "D级暂不参与",
-        "score": 72.0,
-        "score_date": "2026-12-14"
+        "score_date": "2026-12-15"
       }
     },
     {
       "code": "002606",
       "name": "大连电瓷",
-      "quantity": 3200,
-      "sellable_quantity": 0,
-      "average_cost": 12.89,
-      "close": 12.88,
-      "market_value": 41216.0,
-      "unrealized_pnl": -32.0,
-      "weight_pct": 5.598300200888733,
-      "signal": {
-        "signal_level": "S",
-        "signal_text": "S级趋势突破",
-        "score": 73.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "301222",
-      "name": "浙江恒威",
-      "quantity": 1800,
-      "sellable_quantity": 0,
-      "average_cost": 22.58,
-      "close": 22.56,
-      "market_value": 40608.0,
-      "unrealized_pnl": -36.0,
-      "weight_pct": 5.51571657991289,
+      "quantity": 3800,
+      "sellable_quantity": 3200,
+      "average_cost": 12.93,
+      "close": 13.15,
+      "market_value": 49970.0,
+      "unrealized_pnl": 836.0,
+      "weight_pct": 6.8974101819025275,
       "signal": {
         "signal_level": "D",
         "signal_text": "D级暂不参与",
-        "score": 79.0,
-        "score_date": "2026-12-14"
+        "score": 71.0,
+        "score_date": "2026-12-15"
       }
     },
     {
-      "code": "603711",
-      "name": "香飘飘",
-      "quantity": 1700,
+      "code": "000088",
+      "name": "盐田港",
+      "quantity": 5200,
       "sellable_quantity": 0,
-      "average_cost": 12.36,
-      "close": 12.35,
-      "market_value": 20995.0,
-      "unrealized_pnl": -17.0,
-      "weight_pct": 2.8517156618220825,
-      "signal": {
-        "signal_level": "D",
-        "signal_text": "D级暂不参与",
-        "score": 67.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "002191",
-      "name": "劲嘉股份",
-      "quantity": 6100,
-      "sellable_quantity": 0,
-      "average_cost": 3.44,
-      "close": 3.44,
-      "market_value": 20984.0,
+      "average_cost": 4.8,
+      "close": 4.8,
+      "market_value": 24960.0,
       "unrealized_pnl": 0.0,
-      "weight_pct": 2.8502215502583748,
+      "weight_pct": 3.4452543153949784,
       "signal": {
         "signal_level": "D",
         "signal_text": "D级暂不参与",
-        "score": 72.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "600930",
-      "name": "华电新能",
-      "quantity": 4900,
-      "sellable_quantity": 0,
-      "average_cost": 4.27,
-      "close": 4.27,
-      "market_value": 20923.0,
-      "unrealized_pnl": 0.0,
-      "weight_pct": 2.8419360224959958,
-      "signal": {
-        "signal_level": "D",
-        "signal_text": "D级暂不参与",
-        "score": 65.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "603889",
-      "name": "新澳股份",
-      "quantity": 2800,
-      "sellable_quantity": 0,
-      "average_cost": 7.47,
-      "close": 7.47,
-      "market_value": 20916.0,
-      "unrealized_pnl": 0.0,
-      "weight_pct": 2.8409852242281817,
-      "signal": {
-        "signal_level": "S",
-        "signal_text": "S级趋势突破",
-        "score": 83.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "000070",
-      "name": "特发信息",
-      "quantity": 1700,
-      "sellable_quantity": 0,
-      "average_cost": 12.31,
-      "close": 12.3,
-      "market_value": 20910.0,
-      "unrealized_pnl": -17.0,
-      "weight_pct": 2.8401702542843412,
-      "signal": {
-        "signal_level": "D",
-        "signal_text": "D级暂不参与",
-        "score": 70.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "002456",
-      "name": "欧菲光",
-      "quantity": 3400,
-      "sellable_quantity": 0,
-      "average_cost": 6.14,
-      "close": 6.14,
-      "market_value": 20876.0,
-      "unrealized_pnl": 0.0,
-      "weight_pct": 2.835552091269245,
-      "signal": {
-        "signal_level": "D",
-        "signal_text": "D级暂不参与",
-        "score": 69.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "002657",
-      "name": "中科金财",
-      "quantity": 1400,
-      "sellable_quantity": 0,
-      "average_cost": 14.88,
-      "close": 14.87,
-      "market_value": 20818.0,
-      "unrealized_pnl": -14.0,
-      "weight_pct": 2.827674048478786,
-      "signal": {
-        "signal_level": "D",
-        "signal_text": "D级暂不参与",
-        "score": 72.0,
-        "score_date": "2026-12-14"
+        "score": 68.0,
+        "score_date": "2026-12-15"
       }
     },
     {
       "code": "002010",
       "name": "传化智联",
-      "quantity": 4400,
-      "sellable_quantity": 0,
+      "quantity": 5300,
+      "sellable_quantity": 4400,
       "average_cost": 4.73,
-      "close": 4.73,
-      "market_value": 20812.0,
-      "unrealized_pnl": 0.0,
-      "weight_pct": 2.8268590785349454,
-      "signal": {
-        "signal_level": "S",
-        "signal_text": "S级趋势突破",
-        "score": 72.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "002099",
-      "name": "海翔药业",
-      "quantity": 3100,
-      "sellable_quantity": 0,
-      "average_cost": 6.71,
-      "close": 6.71,
-      "market_value": 20801.0,
-      "unrealized_pnl": 0.0,
-      "weight_pct": 2.8253649669712377,
-      "signal": {
-        "signal_level": "D",
-        "signal_text": "D级暂不参与",
-        "score": 75.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "002627",
-      "name": "三峡旅游",
-      "quantity": 2900,
-      "sellable_quantity": 2900,
-      "average_cost": 7.17,
-      "close": 7.15,
-      "market_value": 20735.0,
-      "unrealized_pnl": -58.0,
-      "weight_pct": 2.816400297588992,
+      "close": 4.7,
+      "market_value": 24910.0,
+      "unrealized_pnl": -159.0,
+      "weight_pct": 3.438352764282408,
       "signal": {
         "signal_level": "D",
         "signal_text": "D级暂不参与",
         "score": 70.0,
-        "score_date": "2026-12-14"
+        "score_date": "2026-12-15"
       }
     },
     {
-      "code": "002746",
-      "name": "仙坛股份",
-      "quantity": 3200,
+      "code": "688303",
+      "name": "大全能源",
+      "quantity": 1400,
       "sellable_quantity": 0,
-      "average_cost": 6.45,
-      "close": 6.45,
-      "market_value": 20640.0,
+      "average_cost": 17.78,
+      "close": 17.76,
+      "market_value": 24864.0,
+      "unrealized_pnl": -28.0,
+      "weight_pct": 3.432003337258844,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 77.0,
+        "score_date": "2026-12-15"
+      }
+    },
+    {
+      "code": "002928",
+      "name": "华夏航空",
+      "quantity": 3600,
+      "sellable_quantity": 0,
+      "average_cost": 6.9,
+      "close": 6.9,
+      "market_value": 24840.0,
       "unrealized_pnl": 0.0,
-      "weight_pct": 2.803496606811516,
-      "signal": {
-        "signal_level": "D",
-        "signal_text": "D级暂不参与",
-        "score": 68.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "603899",
-      "name": "晨光股份",
-      "quantity": 800,
-      "sellable_quantity": 0,
-      "average_cost": 25.28,
-      "close": 25.26,
-      "market_value": 20208.0,
-      "unrealized_pnl": -16.0,
-      "weight_pct": 2.7448187708549963,
-      "signal": {
-        "signal_level": "D",
-        "signal_text": "D级暂不参与",
-        "score": 71.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "600983",
-      "name": "惠而浦",
-      "quantity": 2000,
-      "sellable_quantity": 2000,
-      "average_cost": 10.45,
-      "close": 10.1,
-      "market_value": 20200.0,
-      "unrealized_pnl": -700.0,
-      "weight_pct": 2.743732144263209,
-      "signal": {
-        "signal_level": "D",
-        "signal_text": "D级暂不参与",
-        "score": 65.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "002507",
-      "name": "涪陵榨菜",
-      "quantity": 1600,
-      "sellable_quantity": 0,
-      "average_cost": 12.52,
-      "close": 12.51,
-      "market_value": 20016.0,
-      "unrealized_pnl": -16.0,
-      "weight_pct": 2.7187397326520983,
-      "signal": {
-        "signal_level": "D",
-        "signal_text": "D级暂不参与",
-        "score": 69.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "301638",
-      "name": "南网数字",
-      "quantity": 1000,
-      "sellable_quantity": 1000,
-      "average_cost": 20.15,
-      "close": 19.83,
-      "market_value": 19830.0,
-      "unrealized_pnl": -320.0,
-      "weight_pct": 2.693475664393041,
+      "weight_pct": 3.4286905927248106,
       "signal": {
         "signal_level": "D",
         "signal_text": "D级暂不参与",
         "score": 67.0,
-        "score_date": "2026-12-14"
+        "score_date": "2026-12-15"
+      }
+    },
+    {
+      "code": "002498",
+      "name": "汉缆股份",
+      "quantity": 4600,
+      "sellable_quantity": 0,
+      "average_cost": 5.38,
+      "close": 5.38,
+      "market_value": 24748.0,
+      "unrealized_pnl": 0.0,
+      "weight_pct": 3.415991738677681,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 68.0,
+        "score_date": "2026-12-15"
+      }
+    },
+    {
+      "code": "603238",
+      "name": "诺邦股份",
+      "quantity": 2300,
+      "sellable_quantity": 0,
+      "average_cost": 10.76,
+      "close": 10.75,
+      "market_value": 24725.0,
+      "unrealized_pnl": -23.0,
+      "weight_pct": 3.412817025165899,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 64.0,
+        "score_date": "2026-12-15"
+      }
+    },
+    {
+      "code": "600057",
+      "name": "厦门象屿",
+      "quantity": 4000,
+      "sellable_quantity": 0,
+      "average_cost": 6.13,
+      "close": 6.13,
+      "market_value": 24520.0,
+      "unrealized_pnl": 0.0,
+      "weight_pct": 3.3845206656043616,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 69.0,
+        "score_date": "2026-12-15"
+      }
+    },
+    {
+      "code": "002406",
+      "name": "远东传动",
+      "quantity": 3800,
+      "sellable_quantity": 0,
+      "average_cost": 6.43,
+      "close": 6.43,
+      "market_value": 24434.0,
+      "unrealized_pnl": 0.0,
+      "weight_pct": 3.3726499976907407,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 70.0,
+        "score_date": "2026-12-15"
+      }
+    },
+    {
+      "code": "600350",
+      "name": "山东高速",
+      "quantity": 2300,
+      "sellable_quantity": 0,
+      "average_cost": 10.63,
+      "close": 10.62,
+      "market_value": 24426.0,
+      "unrealized_pnl": -23.0,
+      "weight_pct": 3.37154574951273,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 47.0,
+        "score_date": "2026-12-15"
+      }
+    },
+    {
+      "code": "300374",
+      "name": "中铁装配",
+      "quantity": 2800,
+      "sellable_quantity": 0,
+      "average_cost": 8.68,
+      "close": 8.68,
+      "market_value": 24304.0,
+      "unrealized_pnl": 0.0,
+      "weight_pct": 3.354705964798059,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 70.0,
+        "score_date": "2026-12-15"
+      }
+    },
+    {
+      "code": "603889",
+      "name": "新澳股份",
+      "quantity": 3200,
+      "sellable_quantity": 2800,
+      "average_cost": 7.49,
+      "close": 7.59,
+      "market_value": 24288.0,
+      "unrealized_pnl": 320.0,
+      "weight_pct": 3.3524974684420368,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 81.0,
+        "score_date": "2026-12-15"
+      }
+    },
+    {
+      "code": "603915",
+      "name": "国茂股份",
+      "quantity": 1300,
+      "sellable_quantity": 0,
+      "average_cost": 18.67,
+      "close": 18.65,
+      "market_value": 24245.0,
+      "unrealized_pnl": -26.0,
+      "weight_pct": 3.3465621344852265,
+      "signal": {
+        "signal_level": "S",
+        "signal_text": "S级趋势突破",
+        "score": 75.0,
+        "score_date": "2026-12-15"
+      }
+    },
+    {
+      "code": "603885",
+      "name": "吉祥航空",
+      "quantity": 2200,
+      "sellable_quantity": 0,
+      "average_cost": 10.96,
+      "close": 10.95,
+      "market_value": 24090.0,
+      "unrealized_pnl": -22.0,
+      "weight_pct": 3.3251673260362593,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 69.0,
+        "score_date": "2026-12-15"
+      }
+    },
+    {
+      "code": "603408",
+      "name": "建霖家居",
+      "quantity": 1900,
+      "sellable_quantity": 0,
+      "average_cost": 12.64,
+      "close": 12.63,
+      "market_value": 23997.0,
+      "unrealized_pnl": -19.0,
+      "weight_pct": 3.3123304409668792,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 67.0,
+        "score_date": "2026-12-15"
+      }
+    },
+    {
+      "code": "600356",
+      "name": "恒丰纸业",
+      "quantity": 2000,
+      "sellable_quantity": 0,
+      "average_cost": 11.99,
+      "close": 11.98,
+      "market_value": 23960.0,
+      "unrealized_pnl": -20.0,
+      "weight_pct": 3.307223293143577,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 68.0,
+        "score_date": "2026-12-15"
+      }
+    },
+    {
+      "code": "601126",
+      "name": "四方股份",
+      "quantity": 800,
+      "sellable_quantity": 0,
+      "average_cost": 29.93,
+      "close": 29.91,
+      "market_value": 23928.0,
+      "unrealized_pnl": -16.0,
+      "weight_pct": 3.3028063004315324,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 63.0,
+        "score_date": "2026-12-15"
+      }
+    },
+    {
+      "code": "000888",
+      "name": "峨眉山Ａ",
+      "quantity": 1500,
+      "sellable_quantity": 0,
+      "average_cost": 15.93,
+      "close": 15.92,
+      "market_value": 23880.0,
+      "unrealized_pnl": -15.0,
+      "weight_pct": 3.2961808113634645,
+      "signal": {
+        "signal_level": "S",
+        "signal_text": "S级趋势突破",
+        "score": 71.0,
+        "score_date": "2026-12-15"
+      }
+    },
+    {
+      "code": "603049",
+      "name": "中策橡胶",
+      "quantity": 600,
+      "sellable_quantity": 0,
+      "average_cost": 39.43,
+      "close": 39.4,
+      "market_value": 23640.0,
+      "unrealized_pnl": -18.0,
+      "weight_pct": 3.2630533660231285,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 59.0,
+        "score_date": "2026-12-15"
+      }
+    },
+    {
+      "code": "002984",
+      "name": "森麒麟",
+      "quantity": 1600,
+      "sellable_quantity": 0,
+      "average_cost": 14.75,
+      "close": 14.74,
+      "market_value": 23584.0,
+      "unrealized_pnl": -16.0,
+      "weight_pct": 3.25532362877705,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 69.0,
+        "score_date": "2026-12-15"
       }
     },
     {
       "code": "600315",
       "name": "上海家化",
-      "quantity": 1000,
-      "sellable_quantity": 0,
+      "quantity": 1200,
+      "sellable_quantity": 1000,
       "average_cost": 19.62,
-      "close": 19.6,
-      "market_value": 19600.0,
-      "unrealized_pnl": -20.0,
-      "weight_pct": 2.662235149879153,
+      "close": 19.56,
+      "market_value": 23472.0,
+      "unrealized_pnl": -72.0,
+      "weight_pct": 3.239864154284893,
       "signal": {
-        "signal_level": "S",
-        "signal_text": "S级趋势突破",
-        "score": 71.0,
-        "score_date": "2026-12-14"
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 64.0,
+        "score_date": "2026-12-15"
       }
     },
     {
-      "code": "600933",
-      "name": "爱柯迪",
-      "quantity": 1200,
-      "sellable_quantity": 1200,
-      "average_cost": 15.51,
-      "close": 16.3,
-      "market_value": 19560.0,
-      "unrealized_pnl": 948.0,
-      "weight_pct": 2.6568020169202162,
+      "code": "300915",
+      "name": "海融科技",
+      "quantity": 1000,
+      "sellable_quantity": 0,
+      "average_cost": 23.44,
+      "close": 23.42,
+      "market_value": 23420.0,
+      "unrealized_pnl": -20.0,
+      "weight_pct": 3.23268654112782,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 82.0,
+        "score_date": "2026-12-15"
+      }
+    },
+    {
+      "code": "688311",
+      "name": "盟升电子",
+      "quantity": 1000,
+      "sellable_quantity": 0,
+      "average_cost": 23.42,
+      "close": 23.4,
+      "market_value": 23400.0,
+      "unrealized_pnl": -20.0,
+      "weight_pct": 3.229925920682792,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 65.0,
+        "score_date": "2026-12-15"
+      }
+    },
+    {
+      "code": "603307",
+      "name": "扬州金泉",
+      "quantity": 900,
+      "sellable_quantity": 0,
+      "average_cost": 25.92,
+      "close": 25.9,
+      "market_value": 23310.0,
+      "unrealized_pnl": -18.0,
+      "weight_pct": 3.217503128680166,
+      "signal": {
+        "signal_level": "S",
+        "signal_text": "S级趋势突破",
+        "score": 77.0,
+        "score_date": "2026-12-15"
+      }
+    },
+    {
+      "code": "603091",
+      "name": "众鑫股份",
+      "quantity": 500,
+      "sellable_quantity": 0,
+      "average_cost": 46.53,
+      "close": 46.5,
+      "market_value": 23250.0,
+      "unrealized_pnl": -15.0,
+      "weight_pct": 3.209221267345082,
       "signal": {
         "signal_level": "D",
         "signal_text": "D级暂不参与",
         "score": 69.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "688651",
-      "name": "盛邦安全",
-      "quantity": 700,
-      "sellable_quantity": 700,
-      "average_cost": 27.28,
-      "close": 27.06,
-      "market_value": 18942.0,
-      "unrealized_pnl": -154.0,
-      "weight_pct": 2.5728601127046384,
-      "signal": {
-        "signal_level": "D",
-        "signal_text": "D级暂不参与",
-        "score": 66.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "601021",
-      "name": "春秋航空",
-      "quantity": 400,
-      "sellable_quantity": 0,
-      "average_cost": 46.33,
-      "close": 46.3,
-      "market_value": 18520.0,
-      "unrealized_pnl": -12.0,
-      "weight_pct": 2.5155405599878526,
-      "signal": {
-        "signal_level": "D",
-        "signal_text": "D级暂不参与",
-        "score": 84.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "301239",
-      "name": "普瑞眼科",
-      "quantity": 500,
-      "sellable_quantity": 0,
-      "average_cost": 35.83,
-      "close": 35.8,
-      "market_value": 17900.0,
-      "unrealized_pnl": -15.0,
-      "weight_pct": 2.4313269991243285,
-      "signal": {
-        "signal_level": "D",
-        "signal_text": "D级暂不参与",
-        "score": 79.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "001221",
-      "name": "悍高集团",
-      "quantity": 400,
-      "sellable_quantity": 0,
-      "average_cost": 44.22,
-      "close": 44.19,
-      "market_value": 17676.0,
-      "unrealized_pnl": -12.0,
-      "weight_pct": 2.400901454554281,
-      "signal": {
-        "signal_level": "D",
-        "signal_text": "D级暂不参与",
-        "score": 68.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "688169",
-      "name": "石头科技",
-      "quantity": 100,
-      "sellable_quantity": 0,
-      "average_cost": 169.62,
-      "close": 169.49,
-      "market_value": 16949.0,
-      "unrealized_pnl": -13.0,
-      "weight_pct": 2.3021542630256002,
-      "signal": {
-        "signal_level": "D",
-        "signal_text": "D级暂不参与",
-        "score": 72.0,
-        "score_date": "2026-12-14"
-      }
-    },
-    {
-      "code": "000858",
-      "name": "五粮液",
-      "quantity": 200,
-      "sellable_quantity": 200,
-      "average_cost": 77.67,
-      "close": 78.71,
-      "market_value": 15742.0,
-      "unrealized_pnl": 208.0,
-      "weight_pct": 2.1382094759896746,
-      "signal": {
-        "signal_level": "D",
-        "signal_text": "D级暂不参与",
-        "score": 63.0,
-        "score_date": "2026-12-14"
+        "score_date": "2026-12-15"
       }
     }
   ],
   "position_changes": {
     "opened": [
       {
-        "code": "000070",
-        "name": "特发信息",
+        "code": "000088",
+        "name": "盐田港",
         "quantity_before": 0,
-        "quantity_after": 1700,
-        "quantity_change": 1700
+        "quantity_after": 5200,
+        "quantity_change": 5200
       },
       {
-        "code": "001221",
-        "name": "悍高集团",
+        "code": "000888",
+        "name": "峨眉山Ａ",
         "quantity_before": 0,
-        "quantity_after": 400,
-        "quantity_change": 400
+        "quantity_after": 1500,
+        "quantity_change": 1500
       },
       {
-        "code": "002010",
-        "name": "传化智联",
+        "code": "002406",
+        "name": "远东传动",
         "quantity_before": 0,
-        "quantity_after": 4400,
-        "quantity_change": 4400
+        "quantity_after": 3800,
+        "quantity_change": 3800
       },
       {
-        "code": "002099",
-        "name": "海翔药业",
+        "code": "002498",
+        "name": "汉缆股份",
         "quantity_before": 0,
-        "quantity_after": 3100,
-        "quantity_change": 3100
+        "quantity_after": 4600,
+        "quantity_change": 4600
       },
       {
-        "code": "002191",
-        "name": "劲嘉股份",
+        "code": "002928",
+        "name": "华夏航空",
         "quantity_before": 0,
-        "quantity_after": 6100,
-        "quantity_change": 6100
+        "quantity_after": 3600,
+        "quantity_change": 3600
       },
       {
-        "code": "002456",
-        "name": "欧菲光",
-        "quantity_before": 0,
-        "quantity_after": 3400,
-        "quantity_change": 3400
-      },
-      {
-        "code": "002507",
-        "name": "涪陵榨菜",
+        "code": "002984",
+        "name": "森麒麟",
         "quantity_before": 0,
         "quantity_after": 1600,
         "quantity_change": 1600
       },
       {
-        "code": "002606",
-        "name": "大连电瓷",
-        "quantity_before": 0,
-        "quantity_after": 3200,
-        "quantity_change": 3200
-      },
-      {
-        "code": "002657",
-        "name": "中科金财",
-        "quantity_before": 0,
-        "quantity_after": 1400,
-        "quantity_change": 1400
-      },
-      {
-        "code": "002746",
-        "name": "仙坛股份",
-        "quantity_before": 0,
-        "quantity_after": 3200,
-        "quantity_change": 3200
-      },
-      {
-        "code": "301222",
-        "name": "浙江恒威",
-        "quantity_before": 0,
-        "quantity_after": 1800,
-        "quantity_change": 1800
-      },
-      {
-        "code": "301239",
-        "name": "普瑞眼科",
-        "quantity_before": 0,
-        "quantity_after": 500,
-        "quantity_change": 500
-      },
-      {
-        "code": "600120",
-        "name": "浙江东方",
-        "quantity_before": 0,
-        "quantity_after": 8900,
-        "quantity_change": 8900
-      },
-      {
-        "code": "600315",
-        "name": "上海家化",
-        "quantity_before": 0,
-        "quantity_after": 1000,
-        "quantity_change": 1000
-      },
-      {
-        "code": "600930",
-        "name": "华电新能",
-        "quantity_before": 0,
-        "quantity_after": 4900,
-        "quantity_change": 4900
-      },
-      {
-        "code": "601021",
-        "name": "春秋航空",
-        "quantity_before": 0,
-        "quantity_after": 400,
-        "quantity_change": 400
-      },
-      {
-        "code": "603112",
-        "name": "华翔股份",
-        "quantity_before": 0,
-        "quantity_after": 2700,
-        "quantity_change": 2700
-      },
-      {
-        "code": "603711",
-        "name": "香飘飘",
-        "quantity_before": 0,
-        "quantity_after": 1700,
-        "quantity_change": 1700
-      },
-      {
-        "code": "603889",
-        "name": "新澳股份",
+        "code": "300374",
+        "name": "中铁装配",
         "quantity_before": 0,
         "quantity_after": 2800,
         "quantity_change": 2800
       },
       {
-        "code": "603899",
-        "name": "晨光股份",
+        "code": "300915",
+        "name": "海融科技",
+        "quantity_before": 0,
+        "quantity_after": 1000,
+        "quantity_change": 1000
+      },
+      {
+        "code": "600057",
+        "name": "厦门象屿",
+        "quantity_before": 0,
+        "quantity_after": 4000,
+        "quantity_change": 4000
+      },
+      {
+        "code": "600350",
+        "name": "山东高速",
+        "quantity_before": 0,
+        "quantity_after": 2300,
+        "quantity_change": 2300
+      },
+      {
+        "code": "600356",
+        "name": "恒丰纸业",
+        "quantity_before": 0,
+        "quantity_after": 2000,
+        "quantity_change": 2000
+      },
+      {
+        "code": "601126",
+        "name": "四方股份",
         "quantity_before": 0,
         "quantity_after": 800,
         "quantity_change": 800
       },
       {
-        "code": "688169",
-        "name": "石头科技",
+        "code": "603049",
+        "name": "中策橡胶",
         "quantity_before": 0,
-        "quantity_after": 100,
-        "quantity_change": 100
+        "quantity_after": 600,
+        "quantity_change": 600
+      },
+      {
+        "code": "603091",
+        "name": "众鑫股份",
+        "quantity_before": 0,
+        "quantity_after": 500,
+        "quantity_change": 500
+      },
+      {
+        "code": "603238",
+        "name": "诺邦股份",
+        "quantity_before": 0,
+        "quantity_after": 2300,
+        "quantity_change": 2300
+      },
+      {
+        "code": "603307",
+        "name": "扬州金泉",
+        "quantity_before": 0,
+        "quantity_after": 900,
+        "quantity_change": 900
+      },
+      {
+        "code": "603408",
+        "name": "建霖家居",
+        "quantity_before": 0,
+        "quantity_after": 1900,
+        "quantity_change": 1900
+      },
+      {
+        "code": "603885",
+        "name": "吉祥航空",
+        "quantity_before": 0,
+        "quantity_after": 2200,
+        "quantity_change": 2200
+      },
+      {
+        "code": "603915",
+        "name": "国茂股份",
+        "quantity_before": 0,
+        "quantity_after": 1300,
+        "quantity_change": 1300
+      },
+      {
+        "code": "688303",
+        "name": "大全能源",
+        "quantity_before": 0,
+        "quantity_after": 1400,
+        "quantity_change": 1400
+      },
+      {
+        "code": "688311",
+        "name": "盟升电子",
+        "quantity_before": 0,
+        "quantity_after": 1000,
+        "quantity_change": 1000
       }
     ],
     "closed": [
       {
-        "code": "300475",
-        "name": "香农芯创",
-        "quantity_before": 300,
+        "code": "000070",
+        "name": "特发信息",
+        "quantity_before": 1700,
         "quantity_after": 0,
-        "quantity_change": -300
+        "quantity_change": -1700
       },
       {
-        "code": "300542",
-        "name": "新晨科技",
-        "quantity_before": 3300,
+        "code": "000858",
+        "name": "五粮液",
+        "quantity_before": 200,
         "quantity_after": 0,
-        "quantity_change": -3300
+        "quantity_change": -200
       },
       {
-        "code": "300662",
-        "name": "科锐国际",
+        "code": "001221",
+        "name": "悍高集团",
+        "quantity_before": 400,
+        "quantity_after": 0,
+        "quantity_change": -400
+      },
+      {
+        "code": "002099",
+        "name": "海翔药业",
+        "quantity_before": 3100,
+        "quantity_after": 0,
+        "quantity_change": -3100
+      },
+      {
+        "code": "002191",
+        "name": "劲嘉股份",
+        "quantity_before": 6100,
+        "quantity_after": 0,
+        "quantity_change": -6100
+      },
+      {
+        "code": "002456",
+        "name": "欧菲光",
+        "quantity_before": 3400,
+        "quantity_after": 0,
+        "quantity_change": -3400
+      },
+      {
+        "code": "002507",
+        "name": "涪陵榨菜",
         "quantity_before": 1600,
         "quantity_after": 0,
         "quantity_change": -1600
       },
       {
-        "code": "600258",
-        "name": "首旅酒店",
-        "quantity_before": 2400,
+        "code": "002627",
+        "name": "三峡旅游",
+        "quantity_before": 2900,
         "quantity_after": 0,
-        "quantity_change": -2400
+        "quantity_change": -2900
       },
       {
-        "code": "600356",
-        "name": "恒丰纸业",
-        "quantity_before": 3000,
+        "code": "002657",
+        "name": "中科金财",
+        "quantity_before": 1400,
         "quantity_after": 0,
-        "quantity_change": -3000
+        "quantity_change": -1400
       },
       {
-        "code": "600502",
-        "name": "安徽建工",
-        "quantity_before": 10000,
+        "code": "002746",
+        "name": "仙坛股份",
+        "quantity_before": 3200,
         "quantity_after": 0,
-        "quantity_change": -10000
+        "quantity_change": -3200
       },
       {
-        "code": "601369",
-        "name": "陕鼓动力",
-        "quantity_before": 5500,
+        "code": "300741",
+        "name": "华宝股份",
+        "quantity_before": 2500,
         "quantity_after": 0,
-        "quantity_change": -5500
+        "quantity_change": -2500
       },
       {
-        "code": "601579",
-        "name": "会稽山",
-        "quantity_before": 1300,
+        "code": "301222",
+        "name": "浙江恒威",
+        "quantity_before": 1800,
         "quantity_after": 0,
-        "quantity_change": -1300
+        "quantity_change": -1800
       },
       {
-        "code": "603173",
-        "name": "福斯达",
+        "code": "301239",
+        "name": "普瑞眼科",
+        "quantity_before": 500,
+        "quantity_after": 0,
+        "quantity_change": -500
+      },
+      {
+        "code": "301638",
+        "name": "南网数字",
         "quantity_before": 1000,
         "quantity_after": 0,
         "quantity_change": -1000
       },
       {
-        "code": "603199",
-        "name": "九华旅游",
-        "quantity_before": 900,
+        "code": "600120",
+        "name": "浙江东方",
+        "quantity_before": 8900,
         "quantity_after": 0,
-        "quantity_change": -900
+        "quantity_change": -8900
       },
       {
-        "code": "603605",
-        "name": "珀莱雅",
+        "code": "600930",
+        "name": "华电新能",
+        "quantity_before": 4900,
+        "quantity_after": 0,
+        "quantity_change": -4900
+      },
+      {
+        "code": "600933",
+        "name": "爱柯迪",
+        "quantity_before": 1200,
+        "quantity_after": 0,
+        "quantity_change": -1200
+      },
+      {
+        "code": "600983",
+        "name": "惠而浦",
+        "quantity_before": 2000,
+        "quantity_after": 0,
+        "quantity_change": -2000
+      },
+      {
+        "code": "601021",
+        "name": "春秋航空",
+        "quantity_before": 400,
+        "quantity_after": 0,
+        "quantity_change": -400
+      },
+      {
+        "code": "603711",
+        "name": "香飘飘",
+        "quantity_before": 1700,
+        "quantity_after": 0,
+        "quantity_change": -1700
+      },
+      {
+        "code": "603899",
+        "name": "晨光股份",
+        "quantity_before": 800,
+        "quantity_after": 0,
+        "quantity_change": -800
+      },
+      {
+        "code": "688169",
+        "name": "石头科技",
+        "quantity_before": 100,
+        "quantity_after": 0,
+        "quantity_change": -100
+      },
+      {
+        "code": "688651",
+        "name": "盛邦安全",
         "quantity_before": 700,
         "quantity_after": 0,
         "quantity_change": -700
       }
     ],
-    "increased": [],
-    "reduced": [
+    "increased": [
       {
-        "code": "000858",
-        "name": "五粮液",
-        "quantity_before": 400,
-        "quantity_after": 200,
-        "quantity_change": -200
+        "code": "002010",
+        "name": "传化智联",
+        "quantity_before": 4400,
+        "quantity_after": 5300,
+        "quantity_change": 900
       },
       {
-        "code": "002627",
-        "name": "三峡旅游",
-        "quantity_before": 5100,
-        "quantity_after": 2900,
-        "quantity_change": -2200
+        "code": "002606",
+        "name": "大连电瓷",
+        "quantity_before": 3200,
+        "quantity_after": 3800,
+        "quantity_change": 600
       },
       {
-        "code": "300741",
-        "name": "华宝股份",
-        "quantity_before": 4300,
-        "quantity_after": 2500,
-        "quantity_change": -1800
-      },
-      {
-        "code": "301638",
-        "name": "南网数字",
-        "quantity_before": 1800,
-        "quantity_after": 1000,
-        "quantity_change": -800
-      },
-      {
-        "code": "600933",
-        "name": "爱柯迪",
-        "quantity_before": 2200,
+        "code": "600315",
+        "name": "上海家化",
+        "quantity_before": 1000,
         "quantity_after": 1200,
-        "quantity_change": -1000
+        "quantity_change": 200
       },
       {
-        "code": "600983",
-        "name": "惠而浦",
-        "quantity_before": 3500,
-        "quantity_after": 2000,
-        "quantity_change": -1500
+        "code": "603112",
+        "name": "华翔股份",
+        "quantity_before": 2700,
+        "quantity_after": 3200,
+        "quantity_change": 500
       },
       {
-        "code": "688651",
-        "name": "盛邦安全",
-        "quantity_before": 1300,
-        "quantity_after": 700,
-        "quantity_change": -600
+        "code": "603889",
+        "name": "新澳股份",
+        "quantity_before": 2800,
+        "quantity_after": 3200,
+        "quantity_change": 400
       }
-    ]
+    ],
+    "reduced": []
   },
   "score_changes": [
     {
       "code": "000070",
       "name": "特发信息",
-      "previous_score": 75.0,
-      "current_score": 70.0,
-      "change": -5.0
+      "previous_score": 70.0,
+      "current_score": 59.0,
+      "change": -11.0
+    },
+    {
+      "code": "000088",
+      "name": "盐田港",
+      "previous_score": 71.0,
+      "current_score": 68.0,
+      "change": -3.0
     },
     {
       "code": "000858",
       "name": "五粮液",
-      "previous_score": 66.0,
-      "current_score": 63.0,
+      "previous_score": 63.0,
+      "current_score": 60.0,
       "change": -3.0
     },
     {
       "code": "001221",
       "name": "悍高集团",
-      "previous_score": 70.0,
-      "current_score": 68.0,
-      "change": -2.0
+      "previous_score": 68.0,
+      "current_score": 65.0,
+      "change": -3.0
     },
     {
       "code": "002010",
       "name": "传化智联",
-      "previous_score": 75.0,
-      "current_score": 72.0,
-      "change": -3.0
-    },
-    {
-      "code": "002456",
-      "name": "欧菲光",
-      "previous_score": 74.0,
-      "current_score": 69.0,
-      "change": -5.0
-    },
-    {
-      "code": "002507",
-      "name": "涪陵榨菜",
-      "previous_score": 71.0,
-      "current_score": 69.0,
+      "previous_score": 72.0,
+      "current_score": 70.0,
       "change": -2.0
     },
     {
-      "code": "002606",
-      "name": "大连电瓷",
-      "previous_score": 78.0,
+      "code": "002099",
+      "name": "海翔药业",
+      "previous_score": 75.0,
       "current_score": 73.0,
+      "change": -2.0
+    },
+    {
+      "code": "002191",
+      "name": "劲嘉股份",
+      "previous_score": 72.0,
+      "current_score": 67.0,
       "change": -5.0
     },
     {
-      "code": "002627",
-      "name": "三峡旅游",
+      "code": "002406",
+      "name": "远东传动",
       "previous_score": 75.0,
       "current_score": 70.0,
       "change": -5.0
     },
     {
-      "code": "002657",
-      "name": "中科金财",
-      "previous_score": 77.0,
-      "current_score": 72.0,
-      "change": -5.0
+      "code": "002456",
+      "name": "欧菲光",
+      "previous_score": 69.0,
+      "current_score": 75.0,
+      "change": 6.0
     },
     {
-      "code": "002746",
-      "name": "仙坛股份",
+      "code": "002498",
+      "name": "汉缆股份",
       "previous_score": 70.0,
       "current_score": 68.0,
       "change": -2.0
     },
     {
-      "code": "300475",
-      "name": "香农芯创",
-      "previous_score": 67.0,
-      "current_score": 64.0,
-      "change": -3.0
-    },
-    {
-      "code": "300542",
-      "name": "新晨科技",
-      "previous_score": 76.0,
-      "current_score": 73.0,
-      "change": -3.0
-    },
-    {
-      "code": "300662",
-      "name": "科锐国际",
-      "previous_score": 78.0,
-      "current_score": 70.0,
+      "code": "002507",
+      "name": "涪陵榨菜",
+      "previous_score": 69.0,
+      "current_score": 61.0,
       "change": -8.0
     },
     {
-      "code": "300741",
-      "name": "华宝股份",
-      "previous_score": 70.0,
-      "current_score": 63.0,
-      "change": -7.0
-    },
-    {
-      "code": "301222",
-      "name": "浙江恒威",
-      "previous_score": 73.0,
-      "current_score": 79.0,
-      "change": 6.0
-    },
-    {
-      "code": "301638",
-      "name": "南网数字",
-      "previous_score": 72.0,
-      "current_score": 67.0,
-      "change": -5.0
-    },
-    {
-      "code": "600120",
-      "name": "浙江东方",
-      "previous_score": 79.0,
-      "current_score": 72.0,
-      "change": -7.0
-    },
-    {
-      "code": "600258",
-      "name": "首旅酒店",
-      "previous_score": 77.0,
-      "current_score": 66.0,
-      "change": -11.0
-    },
-    {
-      "code": "600356",
-      "name": "恒丰纸业",
-      "previous_score": 68.0,
-      "current_score": 73.0,
-      "change": 5.0
-    },
-    {
-      "code": "600502",
-      "name": "安徽建工",
-      "previous_score": 65.0,
-      "current_score": 60.0,
-      "change": -5.0
-    },
-    {
-      "code": "600930",
-      "name": "华电新能",
-      "previous_score": 70.0,
-      "current_score": 65.0,
-      "change": -5.0
-    },
-    {
-      "code": "600933",
-      "name": "爱柯迪",
-      "previous_score": 71.0,
-      "current_score": 69.0,
-      "change": -2.0
-    },
-    {
-      "code": "600983",
-      "name": "惠而浦",
-      "previous_score": 70.0,
-      "current_score": 65.0,
-      "change": -5.0
-    },
-    {
-      "code": "603199",
-      "name": "九华旅游",
-      "previous_score": 72.0,
-      "current_score": 70.0,
-      "change": -2.0
-    },
-    {
-      "code": "603605",
-      "name": "珀莱雅",
-      "previous_score": 69.0,
-      "current_score": 72.0,
-      "change": 3.0
-    },
-    {
-      "code": "603711",
-      "name": "香飘飘",
-      "previous_score": 74.0,
-      "current_score": 67.0,
-      "change": -7.0
-    },
-    {
-      "code": "603899",
-      "name": "晨光股份",
+      "code": "002606",
+      "name": "大连电瓷",
       "previous_score": 73.0,
       "current_score": 71.0,
       "change": -2.0
     },
     {
-      "code": "688169",
-      "name": "石头科技",
-      "previous_score": 82.0,
-      "current_score": 72.0,
-      "change": -10.0
+      "code": "002627",
+      "name": "三峡旅游",
+      "previous_score": 70.0,
+      "current_score": 68.0,
+      "change": -2.0
     },
     {
-      "code": "688651",
-      "name": "盛邦安全",
+      "code": "002657",
+      "name": "中科金财",
+      "previous_score": 72.0,
+      "current_score": 70.0,
+      "change": -2.0
+    },
+    {
+      "code": "002746",
+      "name": "仙坛股份",
+      "previous_score": 68.0,
+      "current_score": 62.0,
+      "change": -6.0
+    },
+    {
+      "code": "002928",
+      "name": "华夏航空",
+      "previous_score": 79.0,
+      "current_score": 67.0,
+      "change": -12.0
+    },
+    {
+      "code": "002984",
+      "name": "森麒麟",
       "previous_score": 71.0,
-      "current_score": 66.0,
+      "current_score": 69.0,
+      "change": -2.0
+    },
+    {
+      "code": "300915",
+      "name": "海融科技",
+      "previous_score": 87.0,
+      "current_score": 82.0,
       "change": -5.0
+    },
+    {
+      "code": "301222",
+      "name": "浙江恒威",
+      "previous_score": 79.0,
+      "current_score": 71.0,
+      "change": -8.0
+    },
+    {
+      "code": "301239",
+      "name": "普瑞眼科",
+      "previous_score": 79.0,
+      "current_score": 72.0,
+      "change": -7.0
+    },
+    {
+      "code": "301638",
+      "name": "南网数字",
+      "previous_score": 67.0,
+      "current_score": 56.0,
+      "change": -11.0
+    },
+    {
+      "code": "600057",
+      "name": "厦门象屿",
+      "previous_score": 74.0,
+      "current_score": 69.0,
+      "change": -5.0
+    },
+    {
+      "code": "600120",
+      "name": "浙江东方",
+      "previous_score": 72.0,
+      "current_score": 77.0,
+      "change": 5.0
+    },
+    {
+      "code": "600315",
+      "name": "上海家化",
+      "previous_score": 71.0,
+      "current_score": 64.0,
+      "change": -7.0
+    },
+    {
+      "code": "600350",
+      "name": "山东高速",
+      "previous_score": 52.0,
+      "current_score": 47.0,
+      "change": -5.0
+    },
+    {
+      "code": "600356",
+      "name": "恒丰纸业",
+      "previous_score": 73.0,
+      "current_score": 68.0,
+      "change": -5.0
+    },
+    {
+      "code": "600933",
+      "name": "爱柯迪",
+      "previous_score": 69.0,
+      "current_score": 76.0,
+      "change": 7.0
+    },
+    {
+      "code": "600983",
+      "name": "惠而浦",
+      "previous_score": 65.0,
+      "current_score": 60.0,
+      "change": -5.0
+    },
+    {
+      "code": "601021",
+      "name": "春秋航空",
+      "previous_score": 84.0,
+      "current_score": 80.0,
+      "change": -4.0
+    },
+    {
+      "code": "601126",
+      "name": "四方股份",
+      "previous_score": 71.0,
+      "current_score": 63.0,
+      "change": -8.0
+    },
+    {
+      "code": "603049",
+      "name": "中策橡胶",
+      "previous_score": 80.0,
+      "current_score": 59.0,
+      "change": -21.0
+    },
+    {
+      "code": "603091",
+      "name": "众鑫股份",
+      "previous_score": 74.0,
+      "current_score": 69.0,
+      "change": -5.0
+    },
+    {
+      "code": "603238",
+      "name": "诺邦股份",
+      "previous_score": 71.0,
+      "current_score": 64.0,
+      "change": -7.0
+    },
+    {
+      "code": "603408",
+      "name": "建霖家居",
+      "previous_score": 72.0,
+      "current_score": 67.0,
+      "change": -5.0
+    },
+    {
+      "code": "603711",
+      "name": "香飘飘",
+      "previous_score": 67.0,
+      "current_score": 72.0,
+      "change": 5.0
+    },
+    {
+      "code": "603885",
+      "name": "吉祥航空",
+      "previous_score": 81.0,
+      "current_score": 69.0,
+      "change": -12.0
+    },
+    {
+      "code": "603889",
+      "name": "新澳股份",
+      "previous_score": 83.0,
+      "current_score": 81.0,
+      "change": -2.0
+    },
+    {
+      "code": "603899",
+      "name": "晨光股份",
+      "previous_score": 71.0,
+      "current_score": 65.0,
+      "change": -6.0
+    },
+    {
+      "code": "688169",
+      "name": "石头科技",
+      "previous_score": 72.0,
+      "current_score": 74.0,
+      "change": 2.0
+    },
+    {
+      "code": "688303",
+      "name": "大全能源",
+      "previous_score": 80.0,
+      "current_score": 77.0,
+      "change": -3.0
+    },
+    {
+      "code": "688311",
+      "name": "盟升电子",
+      "previous_score": 72.0,
+      "current_score": 65.0,
+      "change": -7.0
     }
   ]
 }
