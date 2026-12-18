@@ -1,0 +1,1020 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-18",
+  "summary": {
+    "total_assets": 705493.03,
+    "cash": 65882.03,
+    "market_value": 639611.0,
+    "daily_pnl": -3748.13,
+    "cumulative_pnl": -294506.97,
+    "daily_return_pct": -0.5284704570727395,
+    "cumulative_return_pct": -29.450697,
+    "positions_count": 16,
+    "position_pct": 90.66156188672764
+  },
+  "trades": {
+    "buys": [
+      {
+        "trade_id": "19ad2559-767a-5f96-8314-d7cd0d021817",
+        "order_id": "ee574f59-06db-5732-8e8a-e6fb4c715f62",
+        "code": "603997",
+        "name": "继峰股份",
+        "side": "BUY",
+        "quantity": 3300,
+        "reference_close": 10.68,
+        "execution_price": 10.69,
+        "gross_amount": 35277.0,
+        "commission": 10.58,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.35,
+        "slippage_cost": 33.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 85.0,
+          "score_date": "2026-12-17"
+        }
+      },
+      {
+        "trade_id": "1a18a2b0-1499-5852-a927-77fcf6b54ea9",
+        "order_id": "36d25e0f-df1c-5885-a8ed-b5e158bc044a",
+        "code": "600567",
+        "name": "山鹰国际",
+        "side": "BUY",
+        "quantity": 41000,
+        "reference_close": 0.86,
+        "execution_price": 0.86,
+        "gross_amount": 35260.0,
+        "commission": 10.58,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.35,
+        "slippage_cost": 0.0,
+        "signal": {
+          "signal_level": "A",
+          "signal_text": "A级超跌反弹",
+          "score": 60.0,
+          "score_date": "2026-12-17"
+        }
+      },
+      {
+        "trade_id": "1b4092a0-5157-58b0-bdbd-087244d227f2",
+        "order_id": "077fdd38-2fcf-5134-8fda-f41541f88875",
+        "code": "688155",
+        "name": "先惠技术",
+        "side": "BUY",
+        "quantity": 700,
+        "reference_close": 48.3,
+        "execution_price": 48.32,
+        "gross_amount": 33824.0,
+        "commission": 10.15,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.34,
+        "slippage_cost": 14.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 77.0,
+          "score_date": "2026-12-17"
+        }
+      },
+      {
+        "trade_id": "370e3fa7-868e-5a80-b196-0efb5117ae7f",
+        "order_id": "c4664722-7aa0-5b5b-afff-17612c19fe06",
+        "code": "603276",
+        "name": "恒兴新材",
+        "side": "BUY",
+        "quantity": 1900,
+        "reference_close": 18.32,
+        "execution_price": 18.33,
+        "gross_amount": 34827.0,
+        "commission": 10.45,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.35,
+        "slippage_cost": 19.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 76.0,
+          "score_date": "2026-12-17"
+        }
+      },
+      {
+        "trade_id": "47b02407-6754-5193-b848-1c150d5dc6d3",
+        "order_id": "e2fc6926-97ec-5528-888f-f4f33148a7d0",
+        "code": "000881",
+        "name": "中广核技",
+        "side": "BUY",
+        "quantity": 5100,
+        "reference_close": 6.88,
+        "execution_price": 6.88,
+        "gross_amount": 35088.0,
+        "commission": 10.53,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.35,
+        "slippage_cost": 0.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 70.0,
+          "score_date": "2026-12-17"
+        }
+      },
+      {
+        "trade_id": "62118d4c-9c94-5061-ba45-6eac50030000",
+        "order_id": "e5723242-a86f-522b-af5e-9e990cff86ca",
+        "code": "300667",
+        "name": "必创科技",
+        "side": "BUY",
+        "quantity": 2100,
+        "reference_close": 16.48,
+        "execution_price": 16.49,
+        "gross_amount": 34629.0,
+        "commission": 10.39,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.35,
+        "slippage_cost": 21.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 70.0,
+          "score_date": "2026-12-17"
+        }
+      },
+      {
+        "trade_id": "91f069bf-00cb-50a4-ad9e-e2ed9da37bce",
+        "order_id": "ab812be0-f253-50f3-9289-2ec170794d49",
+        "code": "300608",
+        "name": "思特奇",
+        "side": "BUY",
+        "quantity": 100,
+        "reference_close": 12.7,
+        "execution_price": 12.71,
+        "gross_amount": 1271.0,
+        "commission": 5.0,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.01,
+        "slippage_cost": 1.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 70.0,
+          "score_date": "2026-12-17"
+        }
+      },
+      {
+        "trade_id": "abfaa0c5-d14a-567d-a254-2842f81eda33",
+        "order_id": "d3b2ea5c-b7b5-539b-ab85-a28b9640cdb8",
+        "code": "001229",
+        "name": "魅视科技",
+        "side": "BUY",
+        "quantity": 1000,
+        "reference_close": 32.14,
+        "execution_price": 32.16,
+        "gross_amount": 32160.0,
+        "commission": 9.65,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.32,
+        "slippage_cost": 20.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 71.0,
+          "score_date": "2026-12-17"
+        }
+      },
+      {
+        "trade_id": "b9796fdb-4a2d-5493-beb6-c54bb76cf191",
+        "order_id": "1fb22dc7-4c5a-5142-a02d-a6cf5b3747c3",
+        "code": "688651",
+        "name": "盛邦安全",
+        "side": "BUY",
+        "quantity": 1100,
+        "reference_close": 29.77,
+        "execution_price": 29.78,
+        "gross_amount": 32758.0,
+        "commission": 9.83,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.33,
+        "slippage_cost": 11.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 71.0,
+          "score_date": "2026-12-17"
+        }
+      },
+      {
+        "trade_id": "c424ec75-361f-5932-a43f-5a765b653d94",
+        "order_id": "928c2343-a9e6-53c4-811c-bc67ec320e3d",
+        "code": "002366",
+        "name": "融发核电",
+        "side": "BUY",
+        "quantity": 7000,
+        "reference_close": 5.03,
+        "execution_price": 5.03,
+        "gross_amount": 35210.0,
+        "commission": 10.56,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.35,
+        "slippage_cost": 0.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 70.0,
+          "score_date": "2026-12-17"
+        }
+      },
+      {
+        "trade_id": "e2a4e440-9358-5a7b-81aa-7a6b6e26db82",
+        "order_id": "d4750048-3b15-5be1-a5f6-eb5e470b9753",
+        "code": "301289",
+        "name": "国缆检测",
+        "side": "BUY",
+        "quantity": 800,
+        "reference_close": 40.25,
+        "execution_price": 40.27,
+        "gross_amount": 32216.0,
+        "commission": 9.66,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.32,
+        "slippage_cost": 16.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 70.0,
+          "score_date": "2026-12-17"
+        }
+      },
+      {
+        "trade_id": "e5a3ccc1-e106-5850-897b-df4b17b21735",
+        "order_id": "1899075e-53c2-5929-b014-478886b2f759",
+        "code": "002351",
+        "name": "漫步者",
+        "side": "BUY",
+        "quantity": 2900,
+        "reference_close": 12.11,
+        "execution_price": 12.12,
+        "gross_amount": 35148.0,
+        "commission": 10.54,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.35,
+        "slippage_cost": 29.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 71.0,
+          "score_date": "2026-12-17"
+        }
+      },
+      {
+        "trade_id": "e6b84e0c-474f-5551-b3d5-5054ca6f60f4",
+        "order_id": "837a0bbc-41d0-5529-8746-fe5edb0647c2",
+        "code": "301222",
+        "name": "浙江恒威",
+        "side": "BUY",
+        "quantity": 2900,
+        "reference_close": 24.22,
+        "execution_price": 24.23,
+        "gross_amount": 70267.0,
+        "commission": 21.08,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.7,
+        "slippage_cost": 29.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 76.0,
+          "score_date": "2026-12-17"
+        }
+      },
+      {
+        "trade_id": "ffa87b4f-8687-588f-8913-e11a9d31867c",
+        "order_id": "4d1b8401-bbb0-5886-a85f-9a232d417cc4",
+        "code": "301491",
+        "name": "汉桑科技",
+        "side": "BUY",
+        "quantity": 900,
+        "reference_close": 36.14,
+        "execution_price": 36.16,
+        "gross_amount": 32544.0,
+        "commission": 9.76,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.33,
+        "slippage_cost": 18.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 74.0,
+          "score_date": "2026-12-17"
+        }
+      },
+      {
+        "trade_id": "fff8d3cc-7995-5f5c-8201-f53387bcfae3",
+        "order_id": "1f43252b-6d5a-5742-a5bb-8bcbe8ed4e20",
+        "code": "002380",
+        "name": "科远智慧",
+        "side": "BUY",
+        "quantity": 1300,
+        "reference_close": 25.81,
+        "execution_price": 25.82,
+        "gross_amount": 33566.0,
+        "commission": 10.07,
+        "stamp_tax": 0.0,
+        "transfer_fee": 0.34,
+        "slippage_cost": 13.0,
+        "signal": {
+          "signal_level": "S",
+          "signal_text": "S级趋势突破",
+          "score": 73.0,
+          "score_date": "2026-12-17"
+        }
+      }
+    ],
+    "sells": [
+      {
+        "trade_id": "1306a8a8-8b0e-59b8-bcde-d23e7e65bc2c",
+        "order_id": "94a2a997-e6bb-5add-817a-7b7c4049b095",
+        "code": "688778",
+        "name": "厦钨新能",
+        "side": "SELL",
+        "quantity": 800,
+        "reference_close": 40.06,
+        "execution_price": 40.04,
+        "gross_amount": 32032.0,
+        "commission": 9.61,
+        "stamp_tax": 16.02,
+        "transfer_fee": 0.32,
+        "slippage_cost": 16.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 76.0,
+          "score_date": "2026-12-17"
+        }
+      },
+      {
+        "trade_id": "474acb4c-8936-50ce-a914-25c8da2278f4",
+        "order_id": "f0eb4844-07ce-5900-b649-fdfd1d2cf155",
+        "code": "301216",
+        "name": "万凯新材",
+        "side": "SELL",
+        "quantity": 2400,
+        "reference_close": 15.09,
+        "execution_price": 15.08,
+        "gross_amount": 36192.0,
+        "commission": 10.86,
+        "stamp_tax": 18.1,
+        "transfer_fee": 0.36,
+        "slippage_cost": 24.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 77.0,
+          "score_date": "2026-12-17"
+        }
+      },
+      {
+        "trade_id": "86b706e3-bccd-57be-b451-423e013d2912",
+        "order_id": "eaa79c64-daf5-52b0-a8fa-ea3507330545",
+        "code": "603399",
+        "name": "永杉锂业",
+        "side": "SELL",
+        "quantity": 3300,
+        "reference_close": 10.98,
+        "execution_price": 10.97,
+        "gross_amount": 36201.0,
+        "commission": 10.86,
+        "stamp_tax": 18.1,
+        "transfer_fee": 0.36,
+        "slippage_cost": 33.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 77.0,
+          "score_date": "2026-12-17"
+        }
+      },
+      {
+        "trade_id": "d508ff88-2034-5c73-96b4-c91c1f352ce7",
+        "order_id": "adf544c7-8bab-5dfd-a68f-539d6f0b6183",
+        "code": "688320",
+        "name": "禾川科技",
+        "side": "SELL",
+        "quantity": 1000,
+        "reference_close": 33.55,
+        "execution_price": 33.53,
+        "gross_amount": 33530.0,
+        "commission": 10.06,
+        "stamp_tax": 16.77,
+        "transfer_fee": 0.34,
+        "slippage_cost": 20.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 71.0,
+          "score_date": "2026-12-17"
+        }
+      },
+      {
+        "trade_id": "e7e9d867-a804-5787-a3a9-72835d1999da",
+        "order_id": "b5c1b2b1-fcdd-5ac1-a6c9-97a5d0079996",
+        "code": "002240",
+        "name": "盛新锂能",
+        "side": "SELL",
+        "quantity": 1900,
+        "reference_close": 18.34,
+        "execution_price": 18.33,
+        "gross_amount": 34827.0,
+        "commission": 10.45,
+        "stamp_tax": 17.41,
+        "transfer_fee": 0.35,
+        "slippage_cost": 19.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 71.0,
+          "score_date": "2026-12-17"
+        }
+      },
+      {
+        "trade_id": "f85d58fd-5680-5712-bd6c-3e3f19675d0f",
+        "order_id": "98b13ff1-a1ff-53be-be49-7a8889f0ac87",
+        "code": "603185",
+        "name": "弘元绿能",
+        "side": "SELL",
+        "quantity": 5500,
+        "reference_close": 12.4,
+        "execution_price": 12.39,
+        "gross_amount": 68145.0,
+        "commission": 20.44,
+        "stamp_tax": 34.07,
+        "transfer_fee": 0.68,
+        "slippage_cost": 55.0,
+        "signal": {
+          "signal_level": "D",
+          "signal_text": "D级暂不参与",
+          "score": 74.0,
+          "score_date": "2026-12-17"
+        }
+      }
+    ]
+  },
+  "positions": [
+    {
+      "code": "301222",
+      "name": "浙江恒威",
+      "quantity": 2900,
+      "sellable_quantity": 0,
+      "average_cost": 24.24,
+      "close": 24.22,
+      "market_value": 70238.0,
+      "unrealized_pnl": -58.0,
+      "weight_pct": 9.955874404599008,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 71.0,
+        "score_date": "2026-12-18"
+      }
+    },
+    {
+      "code": "300608",
+      "name": "思特奇",
+      "quantity": 5500,
+      "sellable_quantity": 5400,
+      "average_cost": 12.91,
+      "close": 12.7,
+      "market_value": 69850.0,
+      "unrealized_pnl": -1155.0,
+      "weight_pct": 9.900877404841264,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 65.0,
+        "score_date": "2026-12-18"
+      }
+    },
+    {
+      "code": "688155",
+      "name": "先惠技术",
+      "quantity": 1400,
+      "sellable_quantity": 700,
+      "average_cost": 47.38,
+      "close": 48.3,
+      "market_value": 67620.0,
+      "unrealized_pnl": 1288.0,
+      "weight_pct": 9.584786401078972,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 75.0,
+        "score_date": "2026-12-18"
+      }
+    },
+    {
+      "code": "600567",
+      "name": "山鹰国际",
+      "quantity": 41000,
+      "sellable_quantity": 0,
+      "average_cost": 0.86,
+      "close": 0.86,
+      "market_value": 35260.0,
+      "unrealized_pnl": 0.0,
+      "weight_pct": 4.997923225407344,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 56.0,
+        "score_date": "2026-12-18"
+      }
+    },
+    {
+      "code": "603997",
+      "name": "继峰股份",
+      "quantity": 3300,
+      "sellable_quantity": 0,
+      "average_cost": 10.69,
+      "close": 10.68,
+      "market_value": 35244.0,
+      "unrealized_pnl": -33.0,
+      "weight_pct": 4.99565530789156,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 78.0,
+        "score_date": "2026-12-18"
+      }
+    },
+    {
+      "code": "002366",
+      "name": "融发核电",
+      "quantity": 7000,
+      "sellable_quantity": 0,
+      "average_cost": 5.03,
+      "close": 5.03,
+      "market_value": 35210.0,
+      "unrealized_pnl": 0.0,
+      "weight_pct": 4.990835983170521,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 73.0,
+        "score_date": "2026-12-18"
+      }
+    },
+    {
+      "code": "002351",
+      "name": "漫步者",
+      "quantity": 2900,
+      "sellable_quantity": 0,
+      "average_cost": 12.12,
+      "close": 12.11,
+      "market_value": 35119.0,
+      "unrealized_pnl": -29.0,
+      "weight_pct": 4.977937202299504,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 65.0,
+        "score_date": "2026-12-18"
+      }
+    },
+    {
+      "code": "000881",
+      "name": "中广核技",
+      "quantity": 5100,
+      "sellable_quantity": 0,
+      "average_cost": 6.88,
+      "close": 6.88,
+      "market_value": 35088.0,
+      "unrealized_pnl": 0.0,
+      "weight_pct": 4.973543112112674,
+      "signal": {
+        "signal_level": "S",
+        "signal_text": "S级趋势突破",
+        "score": 70.0,
+        "score_date": "2026-12-18"
+      }
+    },
+    {
+      "code": "603276",
+      "name": "恒兴新材",
+      "quantity": 1900,
+      "sellable_quantity": 0,
+      "average_cost": 18.34,
+      "close": 18.32,
+      "market_value": 34808.0,
+      "unrealized_pnl": -38.0,
+      "weight_pct": 4.933854555586467,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 73.0,
+        "score_date": "2026-12-18"
+      }
+    },
+    {
+      "code": "300667",
+      "name": "必创科技",
+      "quantity": 2100,
+      "sellable_quantity": 0,
+      "average_cost": 16.5,
+      "close": 16.48,
+      "market_value": 34608.0,
+      "unrealized_pnl": -42.0,
+      "weight_pct": 4.905505586639176,
+      "signal": {
+        "signal_level": "S",
+        "signal_text": "S级趋势突破",
+        "score": 70.0,
+        "score_date": "2026-12-18"
+      }
+    },
+    {
+      "code": "002380",
+      "name": "科远智慧",
+      "quantity": 1300,
+      "sellable_quantity": 0,
+      "average_cost": 25.83,
+      "close": 25.81,
+      "market_value": 33553.0,
+      "unrealized_pnl": -26.0,
+      "weight_pct": 4.7559647754422185,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 74.0,
+        "score_date": "2026-12-18"
+      }
+    },
+    {
+      "code": "688651",
+      "name": "盛邦安全",
+      "quantity": 1100,
+      "sellable_quantity": 0,
+      "average_cost": 29.79,
+      "close": 29.77,
+      "market_value": 32747.0,
+      "unrealized_pnl": -22.0,
+      "weight_pct": 4.641718430584636,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 68.0,
+        "score_date": "2026-12-18"
+      }
+    },
+    {
+      "code": "301491",
+      "name": "汉桑科技",
+      "quantity": 900,
+      "sellable_quantity": 0,
+      "average_cost": 36.17,
+      "close": 36.14,
+      "market_value": 32526.0,
+      "unrealized_pnl": -27.0,
+      "weight_pct": 4.61039281989788,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 69.0,
+        "score_date": "2026-12-18"
+      }
+    },
+    {
+      "code": "301289",
+      "name": "国缆检测",
+      "quantity": 800,
+      "sellable_quantity": 0,
+      "average_cost": 40.28,
+      "close": 40.25,
+      "market_value": 32200.0,
+      "unrealized_pnl": -24.0,
+      "weight_pct": 4.564184000513796,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 73.0,
+        "score_date": "2026-12-18"
+      }
+    },
+    {
+      "code": "001229",
+      "name": "魅视科技",
+      "quantity": 1000,
+      "sellable_quantity": 0,
+      "average_cost": 32.17,
+      "close": 32.14,
+      "market_value": 32140.0,
+      "unrealized_pnl": -30.0,
+      "weight_pct": 4.55567930982961,
+      "signal": {
+        "signal_level": "S",
+        "signal_text": "S级趋势突破",
+        "score": 72.0,
+        "score_date": "2026-12-18"
+      }
+    },
+    {
+      "code": "688311",
+      "name": "盟升电子",
+      "quantity": 1000,
+      "sellable_quantity": 1000,
+      "average_cost": 23.42,
+      "close": 23.4,
+      "market_value": 23400.0,
+      "unrealized_pnl": -20.0,
+      "weight_pct": 3.3168293668330073,
+      "signal": {
+        "signal_level": "D",
+        "signal_text": "D级暂不参与",
+        "score": 59.0,
+        "score_date": "2026-12-18"
+      }
+    }
+  ],
+  "position_changes": {
+    "opened": [
+      {
+        "code": "000881",
+        "name": "中广核技",
+        "quantity_before": 0,
+        "quantity_after": 5100,
+        "quantity_change": 5100
+      },
+      {
+        "code": "001229",
+        "name": "魅视科技",
+        "quantity_before": 0,
+        "quantity_after": 1000,
+        "quantity_change": 1000
+      },
+      {
+        "code": "002351",
+        "name": "漫步者",
+        "quantity_before": 0,
+        "quantity_after": 2900,
+        "quantity_change": 2900
+      },
+      {
+        "code": "002366",
+        "name": "融发核电",
+        "quantity_before": 0,
+        "quantity_after": 7000,
+        "quantity_change": 7000
+      },
+      {
+        "code": "002380",
+        "name": "科远智慧",
+        "quantity_before": 0,
+        "quantity_after": 1300,
+        "quantity_change": 1300
+      },
+      {
+        "code": "300667",
+        "name": "必创科技",
+        "quantity_before": 0,
+        "quantity_after": 2100,
+        "quantity_change": 2100
+      },
+      {
+        "code": "301222",
+        "name": "浙江恒威",
+        "quantity_before": 0,
+        "quantity_after": 2900,
+        "quantity_change": 2900
+      },
+      {
+        "code": "301289",
+        "name": "国缆检测",
+        "quantity_before": 0,
+        "quantity_after": 800,
+        "quantity_change": 800
+      },
+      {
+        "code": "301491",
+        "name": "汉桑科技",
+        "quantity_before": 0,
+        "quantity_after": 900,
+        "quantity_change": 900
+      },
+      {
+        "code": "600567",
+        "name": "山鹰国际",
+        "quantity_before": 0,
+        "quantity_after": 41000,
+        "quantity_change": 41000
+      },
+      {
+        "code": "603276",
+        "name": "恒兴新材",
+        "quantity_before": 0,
+        "quantity_after": 1900,
+        "quantity_change": 1900
+      },
+      {
+        "code": "603997",
+        "name": "继峰股份",
+        "quantity_before": 0,
+        "quantity_after": 3300,
+        "quantity_change": 3300
+      },
+      {
+        "code": "688651",
+        "name": "盛邦安全",
+        "quantity_before": 0,
+        "quantity_after": 1100,
+        "quantity_change": 1100
+      }
+    ],
+    "closed": [
+      {
+        "code": "002240",
+        "name": "盛新锂能",
+        "quantity_before": 1900,
+        "quantity_after": 0,
+        "quantity_change": -1900
+      },
+      {
+        "code": "301216",
+        "name": "万凯新材",
+        "quantity_before": 2400,
+        "quantity_after": 0,
+        "quantity_change": -2400
+      },
+      {
+        "code": "603185",
+        "name": "弘元绿能",
+        "quantity_before": 5500,
+        "quantity_after": 0,
+        "quantity_change": -5500
+      },
+      {
+        "code": "603399",
+        "name": "永杉锂业",
+        "quantity_before": 3300,
+        "quantity_after": 0,
+        "quantity_change": -3300
+      },
+      {
+        "code": "688320",
+        "name": "禾川科技",
+        "quantity_before": 1000,
+        "quantity_after": 0,
+        "quantity_change": -1000
+      },
+      {
+        "code": "688778",
+        "name": "厦钨新能",
+        "quantity_before": 800,
+        "quantity_after": 0,
+        "quantity_change": -800
+      }
+    ],
+    "increased": [
+      {
+        "code": "300608",
+        "name": "思特奇",
+        "quantity_before": 5400,
+        "quantity_after": 5500,
+        "quantity_change": 100
+      },
+      {
+        "code": "688155",
+        "name": "先惠技术",
+        "quantity_before": 700,
+        "quantity_after": 1400,
+        "quantity_change": 700
+      }
+    ],
+    "reduced": []
+  },
+  "score_changes": [
+    {
+      "code": "001229",
+      "name": "魅视科技",
+      "previous_score": 71.0,
+      "current_score": 72.0,
+      "change": 1.0
+    },
+    {
+      "code": "002240",
+      "name": "盛新锂能",
+      "previous_score": 71.0,
+      "current_score": 68.0,
+      "change": -3.0
+    },
+    {
+      "code": "002351",
+      "name": "漫步者",
+      "previous_score": 71.0,
+      "current_score": 65.0,
+      "change": -6.0
+    },
+    {
+      "code": "002366",
+      "name": "融发核电",
+      "previous_score": 70.0,
+      "current_score": 73.0,
+      "change": 3.0
+    },
+    {
+      "code": "002380",
+      "name": "科远智慧",
+      "previous_score": 73.0,
+      "current_score": 74.0,
+      "change": 1.0
+    },
+    {
+      "code": "300608",
+      "name": "思特奇",
+      "previous_score": 70.0,
+      "current_score": 65.0,
+      "change": -5.0
+    },
+    {
+      "code": "301216",
+      "name": "万凯新材",
+      "previous_score": 77.0,
+      "current_score": 82.0,
+      "change": 5.0
+    },
+    {
+      "code": "301222",
+      "name": "浙江恒威",
+      "previous_score": 76.0,
+      "current_score": 71.0,
+      "change": -5.0
+    },
+    {
+      "code": "301289",
+      "name": "国缆检测",
+      "previous_score": 70.0,
+      "current_score": 73.0,
+      "change": 3.0
+    },
+    {
+      "code": "301491",
+      "name": "汉桑科技",
+      "previous_score": 74.0,
+      "current_score": 69.0,
+      "change": -5.0
+    },
+    {
+      "code": "600567",
+      "name": "山鹰国际",
+      "previous_score": 60.0,
+      "current_score": 56.0,
+      "change": -4.0
+    },
+    {
+      "code": "603276",
+      "name": "恒兴新材",
+      "previous_score": 76.0,
+      "current_score": 73.0,
+      "change": -3.0
+    },
+    {
+      "code": "603399",
+      "name": "永杉锂业",
+      "previous_score": 77.0,
+      "current_score": 80.0,
+      "change": 3.0
+    },
+    {
+      "code": "603997",
+      "name": "继峰股份",
+      "previous_score": 85.0,
+      "current_score": 78.0,
+      "change": -7.0
+    },
+    {
+      "code": "688155",
+      "name": "先惠技术",
+      "previous_score": 77.0,
+      "current_score": 75.0,
+      "change": -2.0
+    },
+    {
+      "code": "688320",
+      "name": "禾川科技",
+      "previous_score": 71.0,
+      "current_score": 73.0,
+      "change": 2.0
+    },
+    {
+      "code": "688651",
+      "name": "盛邦安全",
+      "previous_score": 71.0,
+      "current_score": 68.0,
+      "change": -3.0
+    },
+    {
+      "code": "688778",
+      "name": "厦钨新能",
+      "previous_score": 76.0,
+      "current_score": 66.0,
+      "change": -10.0
+    }
+  ]
+}
